@@ -50,4 +50,4 @@ cd site && npx vercel deploy --prod                   # publica
 
 ## Aviso
 
-As provas, imagens e resumos são material das disciplinas da faculdade, reunidos aqui só para estudo pessoal. Por isso este repositório é **privado** — não redistribua o conteúdo.
+As provas, imagens, gabaritos e resumos reunidos aqui são material das disciplinas da faculdade, de autoria dos professores, compilados apenas para estudo. Não são de minha autoria e não têm fins comerciais.
