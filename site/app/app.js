@@ -138,6 +138,7 @@ function caderno(slug, BASE, C){
         :modo==='imagens'?ATLAS.filter(e=>e.topic===k).length
         :modo==='cartoes'?BARALHO.filter(c=>c.topic===k).length
         :Q.filter(q=>modo==='prova'?q.prova===k:q.topic===k).length;
+      if(n===0&&(modo==='imagens'||modo==='cartoes')) return;  // tópico sem figura não vira aba
       a.innerHTML=esc(nome)+(n!==''?`<span class="c num">${n}</span>`:'');
       a.href=R+'/'+modo+'/'+k;
       if(k===chave){a.className='on'; a.setAttribute('aria-selected','true');}
@@ -453,7 +454,9 @@ function caderno(slug, BASE, C){
   function desenhar([m,k,sec]){
     const antes=modo;
     modo=['topico','prova','resumo','erros'].includes(m)||(m==='imagens'&&temAtlas)||(m==='cartoes'&&temCartoes)?m:'topico';
-    const keys=modo==='prova'?PRO:TOP;
+    let keys=modo==='prova'?PRO:TOP;
+    if(modo==='imagens') keys=keys.filter(x=>ATLAS.some(e=>e.topic===x));
+    if(modo==='cartoes') keys=keys.filter(x=>BARALHO.some(c=>c.topic===x));
     chave=keys.includes(k)?k:keys[0];
     if(modo==='erros'&&antes!=='erros') errosSnap=null;
     cabecalho(); contarErros();
