@@ -43,6 +43,14 @@ window.CADERNO = {
   "T30": {
    "nome": "T30",
    "descricao": "Morfão M3 · Turma XXX (AVA 2025.1)"
+  },
+  "T31": {
+   "nome": "T31",
+   "descricao": "Morfão M3 · Turma XXXI (Comissão de Formatura)"
+  },
+  "T32": {
+   "nome": "T32",
+   "descricao": "Morfão M3 · Avaliação Teórica Geral · Turma XXXII"
   }
  },
  "questoes": [
@@ -1965,6 +1973,967 @@ window.CADERNO = {
    ],
    "ans": 1,
    "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T31-1",
+   "prova": "T31",
+   "pos": "1",
+   "ord": 1,
+   "topic": "MIC",
+   "enun": "Em ressecção transuretral de bexiga, observa-se proliferação de células epiteliais de padrão transicional, com aumento de celularidade, pleomorfismo, anisocitose, anisocariose, cariomegalia, hipercromatismo e figuras de mitose. Em vários cortes, os ninhos de células neoplásicas <b>ultrapassam a lâmina própria e infiltram fibras musculares</b> da parede vesical.<br><b>Do ponto de vista anatomopatológico, o achado mais crítico para a definição do comportamento biológico e do estadiamento deste tumor é:</b>",
+   "com": "A questão pede o achado <b>mais crítico</b>, e isso muda a resposta: todas as alterações citadas existem, mas só uma define <b>estadiamento</b>.<br>A <b>invasão da camada muscular</b> é o divisor de águas do carcinoma urotelial: é ela que define o estágio <b>T2</b> e muda a conduta de ressecção transuretral para <b>cistectomia</b>.<br>Por que as outras não servem, mesmo estando corretas em parte:<br>• <b>Mitoses</b> aparecem em tecido normal em proliferação — por si só não fecham malignidade;<br>• <b>Pleomorfismo e hipercromatismo</b> definem o <b>GRAU</b> (quão atípico), não o <b>ESTÁGIO</b> (quão longe chegou);<br>• <b>Padrão transicional</b> é o <b>tipo histológico</b>, e existe tanto no papiloma urotelial quanto no carcinoma.<br>Guarde a separação: <b>grau</b> = atipia celular · <b>estágio</b> = extensão anatômica. O prognóstico depende sobretudo do segundo.",
+   "opts": [
+    "A presença de figuras de mitose, que estabelecem o diagnóstico de neoplasia maligna.",
+    "A invasão da camada muscular, que eleva o estágio tumoral e se associa a pior prognóstico.",
+    "Pleomorfismo nuclear e hipercromatismo, que definem carcinoma invasivo de alto grau.",
+    "O padrão transicional do epitélio, que diferencia lesões benignas de malignas."
+   ],
+   "ans": 1,
+   "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T31-2",
+   "prova": "T31",
+   "pos": "2",
+   "ord": 2,
+   "topic": "CAR",
+   "enun": "Paciente de 36 anos procura aconselhamento genético. <b>Mãe com câncer de mama aos 42, avó materna com câncer de ovário, tia materna com câncer de mama aos 38 e irmã com tumor de mama triplo-negativo.</b> O teste genético revela mutação que <b>compromete a recombinação homóloga</b>, levando à instabilidade genômica e elevando o risco de câncer de mama para até 80%.<br><b>Qual é o gene mais provavelmente mutado?</b>",
+   "com": "A expressão <b>“compromete a recombinação homóloga”</b> entrega a resposta sozinha: é a função do <b>BRCA1</b>, gene de <b>reparo de quebras de fita dupla</b>.<br>Os outros três dados do caso confirmam o perfil clássico do BRCA1:<br>• <b>Câncer de mama precoce</b> (42 e 38 anos, abaixo dos 50);<br>• <b>Câncer de OVÁRIO</b> na família — a associação mama + ovário é a marca do BRCA1;<br>• <b>Tumor triplo-negativo</b> na irmã, subtipo predominante nas portadoras.<br>Por que não as outras:<br>• <b>HER2</b> é um <b>proto-oncogene</b> (receptor de membrana), não gene de reparo, e sua alteração é somática, não hereditária;<br>• <b>ESR1</b> liga-se a tumores hormônio-dependentes, o oposto do triplo-negativo;<br>• <b>TP53</b> causa <b>Li-Fraumeni</b>, mas com um espectro bem mais amplo (sarcomas, SNC, adrenocortical) — e não é um gene de recombinação homóloga.<br>Vale lembrar a consequência terapêutica: a falha na recombinação homóloga torna o tumor sensível aos <b>inibidores de PARP</b>, por letalidade sintética.",
+   "opts": [
+    "HER2, associado à superexpressão de receptores de membrana e a tumores hormônio-negativos.",
+    "ESR1, associado a tumores hormônio-dependentes com baixa relação com síndrome hereditária familiar.",
+    "TP53, associado à síndrome de Li-Fraumeni, com relação direta com padrão predominante de tumor triplo-negativo.",
+    "BRCA1, associado a falha na recombinação homóloga, câncer de mama precoce, tumores triplo-negativos e risco aumentado de câncer de ovário."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T31-3",
+   "prova": "T31",
+   "pos": "3",
+   "ord": 3,
+   "topic": "IMU",
+   "enun": "Paciente com melanoma metastático estava em terapia com <b>linfócitos T específicos para um epítopo derivado de tirosinase</b>. Após resposta inicial robusta, o tumor voltou a crescer. A nova análise mostra que as células remanescentes <b>preservam o MHC-I</b>, mas <b>não expressam mais o epítopo-alvo</b>, apesar de manterem outros antígenos.<br><b>Qual mecanismo de escape explica essa evolução?</b>",
+   "com": "O caso descreve a <b>imunoedição acontecendo em tempo real</b>, e o enunciado fecha as outras portas de propósito:<br>• O <b>MHC-I está preservado</b> → não é falha de apresentação (elimina B);<br>• <b>Outros antígenos permanecem</b> → o tumor não perdeu a imunogenicidade em geral;<br>• O que sumiu foi <b>exatamente o epítopo-alvo</b> da terapia.<br>Isso é <b>seleção darwiniana</b>: a pressão terapêutica eliminou os clones que expressavam tirosinase e deixou sobreviverem os que não a expressavam. O tratamento <b>editou</b> o tumor.<br>É a <b>terceira fase</b> dos três “Es” (eliminação → equilíbrio → <b>evasão</b>), e explica por que terapias dirigidas a <b>um único antígeno</b> tendem a falhar com o tempo — daí o interesse em abordagens multialvo.<br>As alternativas A e D descrevem mecanismos reais de evasão, mas que atuam sobre o <b>linfócito</b>, não sobre o antígeno; e nada no caso aponta para IL-10, Treg ou PD-L1.",
+   "opts": [
+    "Expansão de Treg induzida pelo excesso de IL-10 tumoral.",
+    "Redução de MHC-I que impede o reconhecimento dos linfócitos T adaptativos.",
+    "Imunoedição, selecionando clones tumorais com perda específica do antígeno reconhecido.",
+    "Exaustão dos linfócitos T devido à presença de PD-L1."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T31-4",
+   "prova": "T31",
+   "pos": "4",
+   "ord": 4,
+   "topic": "MIC",
+   "enun": "AC, mulher de 42 anos, pele branca, com lesão próxima ao <b>lábio superior</b>, de evolução progressiva, com <b>ulceração central</b>, limites mal definidos e <b>bordas elevadas e eritematosas</b>. A fotomicrografia da biópsia está apresentada abaixo.<br><b>Qual das alternativas apresenta a descrição microscópica mais adequada nesse caso?</b>",
+   "com": "A lâmina mostra <b>carcinoma escamoso bem diferenciado</b>: citoplasma <b>amplo e eosinofílico</b> (produz queratina), núcleos <b>pleomórficos e despolarizados</b> e <b>pérolas córneas</b>.<br>Repare que <b>A e C descrevem quase a mesma coisa</b> e diferem em dois pontos — é aí que a questão se decide:<br>• <b>Polarizados × despolarizados</b>: a neoplasia maligna <b>PERDE</b> a polaridade, logo o correto é <b>despolarizados</b>;<br>• <b>Bem diferenciado × indiferenciado</b>: a presença de <b>pérola córnea</b> é prova de <b>boa diferenciação</b>. Dizer “pérolas córneas (indiferenciado)” é contraditório em si mesmo.<br>As outras: <b>B</b> descreve <b>papiloma</b> (benigno, com eixo fibrovascular e sem atipias) e <b>D</b> descreve <b>carcinoma basocelular</b> (basaloide, em paliçada, com fendas de retração).<br>Clinicamente, úlcera de <b>bordas elevadas</b> em lábio de paciente de pele clara é apresentação típica do escamoso — e o lábio inferior/superior é sítio de alta exposição solar.",
+   "opts": [
+    "Proliferação de células epiteliais com citoplasma amplo e eosinofílico, núcleos pleomórficos e despolarizados, de cromatina irregular e <b>pérolas córneas</b> (bem diferenciado).",
+    "Proliferação epitelial benigna caracterizada por projeções digitiformes de epitélio escamoso estratificado, sustentadas por eixo fibrovascular central, com maturação preservada e sem atipias significativas.",
+    "Proliferação de células epiteliais com citoplasma amplo e eosinofílico, núcleos pleomórficos e <b>polarizados</b>, de cromatina irregular e pérolas córneas (indiferenciado).",
+    "Proliferação de células epiteliais basaloides formando ninhos e cordões na derme, com paliçada nuclear periférica e fendas artefatuais entre os blocos tumorais e o estroma."
+   ],
+   "ans": 0,
+   "official": "A",
+   "img": [
+    "img/t31-q04.jpg"
+   ]
+  },
+  {
+   "type": "mc",
+   "id": "T31-5",
+   "prova": "T31",
+   "pos": "5",
+   "ord": 5,
+   "topic": "MIC",
+   "enun": "Biópsia de <b>massa retroperitoneal em criança de 4 anos</b> revela proliferação difusa de <b>células pequenas e redondas, com cromatina densa e escasso citoplasma</b>, formando arranjos em paliçada ao redor de espaços centrais, configurando <b>rosetas e pseudorosetas</b>. Alto índice mitótico e áreas de necrose.<br><b>Qual interpretação histológica é mais apropriada?</b>",
+   "com": "Três elementos convergem para <b>neoplasia BLASTEMATOSA</b>: <b>células pequenas, redondas e azuis</b> (basofílicas, por alta relação núcleo:citoplasma), formação de <b>rosetas e pseudorosetas</b>, e o contexto de <b>criança pequena com massa retroperitoneal</b> — provavelmente <b>neuroblastoma</b>, de origem adrenal ou da cadeia simpática.<br>A alternativa A é a armadilha mais fina, porque o <b>carcinoma basocelular TAMBÉM tem células basaloides em paliçada</b>. O que o exclui é o resto: ele é uma lesão <b>de pele</b>, não retroperitoneal, e não forma rosetas verdadeiras.<br>• <b>C</b> — o linfoma forma <b>lençóis</b>, não rosetas;<br>• <b>D</b> — neoplasia glandular forma <b>ductos, túbulos e ácinos</b>; roseta não é estrutura glandular.<br>O grupo dos <b>“small round blue cell tumors”</b>: neuroblastoma, nefroblastoma, retinoblastoma, meduloblastoma, rabdomiossarcoma e Ewing.",
+   "opts": [
+    "A presença de células pequenas redondas e basofílicas em arranjos de paliçada é típica de carcinoma basocelular, portanto neoplasia epitelial de revestimento.",
+    "A presença de células pequenas, basofílicas, com disposição rosetoide favorece neoplasia blastematosa.",
+    "A presença de células pequenas e redondas de cromatina densa e escasso citoplasma é típica de linfoma e, portanto, neoplasia hematopoética.",
+    "A formação de rosetas é típica de neoplasias glandulares, portanto trata-se de adenocarcinoma."
+   ],
+   "ans": 1,
+   "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T31-6",
+   "prova": "T31",
+   "pos": "6",
+   "ord": 6,
+   "topic": "CAR",
+   "enun": "No estudo do controle da proliferação celular, o gene <b>RB</b> é destacado por sua função no checkpoint <b>G1/S</b>. Considere:<br>I. Quando <b>hipofosforilado</b>, o RB impede a progressão da célula para a fase S, bloqueando a transcrição de genes necessários à replicação do DNA.<br><b>PORQUE</b><br>II. A fosforilação do RB por CDKs faz parte do processo normal de entrada na fase S durante a divisão celular.",
+   "com": "As <b>duas assertivas são verdadeiras</b>, e vale fixar o conteúdo delas antes da relação:<br>• <b>Rb HIPOfosforilada = ATIVA = freio LIGADO</b>. Ela sequestra o <b>E2F</b> e impede a transcrição dos genes da fase S.<br>• <b>Rb HIPERfosforilada = INATIVA = freio SOLTO</b>. A fosforilação pelo complexo <b>ciclina D-CDK4/6</b> libera o E2F — e isso é o evento <b>normal</b> de entrada em S.<br>O gabarito considera que <b>a II não justifica a I</b>: a I descreve o que a Rb faz quando está <b>ativa</b>, enquanto a II descreve como ela é <b>desativada</b>. São estados opostos, não causa e consequência.<br>Em questões de asserção-razão, o método é sempre: <b>(1)</b> a I é verdadeira? <b>(2)</b> a II é verdadeira? <b>(3)</b> a II é a <b>causa</b> da I? Aqui as duas primeiras são sim e a terceira, pelo gabarito, é não.<br>E lembre de quem tira o freio na prática: o <b>E7 do HPV</b> liga-se à Rb e desloca o E2F, dispensando a fosforilação.",
+   "opts": [
+    "I é falsa e II é verdadeira.",
+    "I e II são verdadeiras e II justifica I.",
+    "I e II são falsas.",
+    "I e II são verdadeiras, mas II não justifica I."
+   ],
+   "ans": 3,
+   "official": "D",
+   "warn": "O gabarito oficial é <b>D</b> (as duas são verdadeiras, mas a II não justifica a I). A alternativa <b>B</b> é defensável: pode-se argumentar que a II explica o mecanismo da I, já que é a fosforilação que inativa a Rb e, portanto, define o que significa estar hipofosforilada. Mantido o gabarito oficial."
+  },
+  {
+   "type": "mc",
+   "id": "T31-7",
+   "prova": "T31",
+   "pos": "7",
+   "ord": 7,
+   "topic": "IMU",
+   "enun": "Paciente com melanoma metastático apresenta linfócitos T CD4+ com <b>expressão elevada de CTLA-4</b> e <b>virtual ausência de coestimulação por B7</b> nas células apresentadoras de antígeno. Os exames funcionais mostram baixa ativação mesmo na presença de antígeno tumoral.<br><b>Qual mecanismo imunológico está atuando?</b>",
+   "com": "A ativação do linfócito T exige <b>dois sinais</b>: o antígeno no MHC (sinal 1) e a <b>coestimulação B7–CD28</b> (sinal 2). Sem o sinal 2, o linfócito entra em <b>anergia</b>.<br>O <b>CTLA-4</b> é o competidor do CD28: liga-se ao <b>mesmo B7</b>, porém com <b>afinidade muito maior</b>, e ainda o remove fisicamente da superfície da APC. Resultado: o B7 fica indisponível para o CD28 e a coestimulação não acontece — exatamente o que o caso descreve.<br>Erros das demais: <b>A</b> e <b>C</b> invertem o sentido (o CTLA-4 <b>inibe</b>, não amplifica); <b>D</b> traz um mecanismo real (TGF-β imunossupressor), mas se contradiz ao dizer que ele “intensifica sinais proliferativos”, e nada no caso aponta para citocinas.<br>Daí a lógica do <b>ipilimumabe</b> (anti-CTLA-4): devolver o B7 ao CD28. Note a diferença para o anti-PD-1 — o <b>CTLA-4</b> age cedo, no <b>linfonodo</b>, durante a ativação; o <b>PD-1</b> age depois, no <b>tecido tumoral</b>, sobre o linfócito já ativado.",
+   "opts": [
+    "O tumor aumenta a expressão de B7 nas APCs, promovendo estímulos excessivos que levam à hiperativação dos linfócitos T.",
+    "O tumor sequestra moléculas B7 através de CTLA-4, bloqueando a ligação com CD28 e reduzindo a ativação dos linfócitos T.",
+    "O tumor induz CTLA-4 a amplificar sinais citotóxicos, aumentando a funcionalidade dos linfócitos durante a resposta imune.",
+    "O tumor secreta citocinas como TGF-β, intensificando sinais proliferativos e diminuindo a ativação dos linfócitos CD4+."
+   ],
+   "ans": 1,
+   "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T31-8",
+   "prova": "T31",
+   "pos": "8",
+   "ord": 8,
+   "topic": "CAR",
+   "enun": "Paciente de 42 anos com histórico familiar de <b>pólipos adenomatosos múltiplos</b> é submetido a colonoscopia, que revela dezenas de lesões adenomatosas. A biópsia demonstra <b>mutação inativadora no gene APC</b>, e a imuno-histoquímica mostra <b>acúmulo nuclear de β-catenina</b>.<br><b>Qual é a explicação mais adequada para o mecanismo molecular envolvido?</b>",
+   "com": "A função normal do <b>APC</b> é fazer parte do <b>complexo de destruição</b> que marca a <b>β-catenina</b> para degradação no citoplasma. Sem APC, a β-catenina <b>se acumula, migra para o NÚCLEO</b> e ativa a transcrição dos genes da <b>via Wnt</b> — proliferação e crescimento.<br>A imuno-histoquímica do caso confirma: o acúmulo é <b>NUCLEAR</b>, e não citoplasmático.<br>As três alternativas erradas invertem o resultado final:<br>• <b>B</b> — acerta que a degradação falha, mas diz que a β-catenina fica <b>retida no citoplasma</b> e que a transcrição <b>diminui</b>;<br>• <b>C</b> — afirma que a via Wnt é <b>inibida</b>, o oposto;<br>• <b>D</b> — minimiza o efeito como “flutuações irregulares”, sem ativação plena.<br>O quadro é o da <b>polipose adenomatosa familiar (PAF)</b>: o paciente herda um alelo de APC já inativado e desenvolve centenas de adenomas, com risco praticamente certo de adenocarcinoma colorretal — daí a colectomia profilática.",
+   "opts": [
+    "A ausência de APC permite acúmulo de β-catenina no núcleo, ativando a transcrição de genes da via Wnt associados à proliferação e ao crescimento tumoral.",
+    "A perda de APC impede a degradação da β-catenina, permitindo sua permanência no citoplasma e reduzindo a transcrição de genes pró-proliferativos.",
+    "A perda de APC impede a entrada de β-catenina no núcleo, inibindo a via Wnt e reduzindo a transformação neoplásica.",
+    "A mutação de APC altera parcialmente o complexo de destruição, permitindo flutuações irregulares nos níveis de β-catenina, sem ativar plenamente a via Wnt."
+   ],
+   "ans": 0,
+   "official": "A"
+  },
+  {
+   "type": "mc",
+   "id": "T31-9",
+   "prova": "T31",
+   "pos": "9",
+   "ord": 9,
+   "topic": "MIC",
+   "enun": "Homem de 47 anos com dor abdominal intermitente, <b>diarreia aquosa</b> e <b>rubor facial recorrente</b>. A tomografia evidencia nódulo de 2,5 cm na alça ileal. Ao exame histológico: <b>ninhos e cordões de células uniformes, citoplasma eosinofílico, núcleos arredondados com cromatina “sal e pimenta” e poucas mitoses</b>.<br><b>Qual(is) imagem(ns) abaixo está(ão) associada(s) ao caso do paciente?</b>",
+   "com": "O caso é um <b>tumor neuroendócrino (carcinoide) do íleo</b>, e a clínica é a da <b>síndrome carcinoide</b>: <b>diarreia aquosa</b> e <b>rubor facial (flushing)</b>, por secreção de <b>serotonina</b> e outras aminas vasoativas.<br>O achado que confirma na lâmina é a <b>cromatina em “sal e pimenta”</b>, finamente granular — marca das neoplasias <b>neuroendócrinas</b>. Some os <b>ninhos e cordões</b> de células uniformes e as <b>poucas mitoses</b>, típicas de tumor neuroendócrino bem diferenciado.<br>Entre as duas imagens, só a <b>A</b> apresenta esse padrão; a B mostra outro tipo histológico e serve de distrator.<br>Detalhe clínico que explica o caso: a síndrome carcinoide completa geralmente só aparece quando há <b>metástase hepática</b> ou quando o tumor drena fora do sistema porta, porque o fígado inativa a serotonina na primeira passagem.",
+   "opts": [
+    "Ambas as imagens.",
+    "Imagem A.",
+    "Imagem B.",
+    "Nenhuma das imagens."
+   ],
+   "ans": 1,
+   "official": "B",
+   "img": [
+    "img/t31-q09.jpg"
+   ]
+  },
+  {
+   "type": "mc",
+   "id": "T31-10",
+   "prova": "T31",
+   "pos": "10",
+   "ord": 10,
+   "topic": "CAR",
+   "enun": "Em um tumor indiferenciado de crescimento rápido, parte das células não completa a mitose: entram em desorganização mitótica progressiva, com <b>fuso multipolar, cromossomos fragmentados, micronúcleos múltiplos</b> e colapso estrutural. A investigação revela <b>danos extensos no DNA</b>, <b>falha no checkpoint da metáfase</b>, <b>ausência total de p53 funcional</b> e tentativa frustrada de reparo.<br><b>Qual afirmação descreve corretamente o papel da catástrofe mitótica para a célula?</b>",
+   "com": "A <b>catástrofe mitótica</b> é uma forma de <b>morte celular</b>, e essa é a chave da questão. Ela funciona como uma <b>rede de segurança de última instância</b>: quando os checkpoints falham e a célula entra em mitose com DNA gravemente danificado, a divisão colapsa e a célula morre.<br>Repare na lógica do enunciado: a <b>p53 ausente</b> é justamente o que <b>permite</b> que a célula chegue à mitose danificada (normalmente ela travaria o ciclo antes). Sem esse freio prévio, a catástrofe mitótica assume o papel de impedir que o material genético instável seja propagado.<br>As três alternativas erradas fazem a mesma inversão: tratam-na como mecanismo de <b>sobrevivência</b> ou de <b>adaptação</b> tumoral, quando ela é o oposto.<br>Vale a implicação terapêutica: vários quimioterápicos (antimitóticos, agentes que danificam o DNA) matam células tumorais exatamente por esse caminho — e tumores com <b>TP53 deficiente</b> tendem a ser <b>mais</b> suscetíveis a ela.",
+   "opts": [
+    "Serve para aumentar a diversidade genética tumoral, ampliando a heterogeneidade e garantindo seleção de clones mais proliferativos.",
+    "Funciona como forma de eliminação celular quando há danos graves ao DNA, evitando que células com material genético instável prossigam para clonagem tumoral.",
+    "Garante a continuidade do ciclo celular, permitindo que células com falhas cromossômicas se adaptem e concluam a divisão.",
+    "Impede a morte celular programada e favorece a sobrevivência de células com múltiplas aneuploidias em condições de estresse mitótico."
+   ],
+   "ans": 1,
+   "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T31-11",
+   "prova": "T31",
+   "pos": "11",
+   "ord": 11,
+   "topic": "CON",
+   "enun": "<b>Analise os casos:</b><br><b>1.</b> Homem de 65 anos, tabagista, com pólipo colônico. Microscopia: proliferação glandular organizada, túbulos revestidos por células colunares, núcleos basais discretamente aumentados, <b>sem pleomorfismo acentuado, sem invasão</b> da lâmina própria ou submucosa.<br><b>2.</b> Mulher de 40 anos com lesão exofítica em mucosa oral. Microscopia: epitélio escamoso formando <b>projeções digitiformes com eixo fibrovascular</b>, células bem diferenciadas, queratinização superficial, <b>sem invasão</b>.<br><b>3.</b> Paciente de 25 anos com massa profunda em coxa esquerda. Microscopia: <b>células fusiformes em feixes entrelaçados</b>, núcleos hipercromáticos e pleomórficos, mitoses frequentes, necrose, origem no tecido conjuntivo.<br><b>Qual a nomenclatura correta para cada lesão, respectivamente?</b>",
+   "com": "Resolva cada caso em duas perguntas — <b>qual tecido?</b> e <b>benigno ou maligno?</b>:<br><b>1.</b> Glandular (túbulos colunares) + <b>sem invasão e sem atipia marcante</b> → benigno → <b>ADENOMA TUBULAR</b>.<br><b>2.</b> Escamoso com <b>projeções digitiformes e eixo fibrovascular</b> + <b>sem invasão</b> → benigno de revestimento → <b>PAPILOMA ESCAMOSO</b>.<br><b>3.</b> <b>Fusiformes</b> de tecido conjuntivo + hipercromasia, pleomorfismo, mitoses e necrose → mesenquimal maligno → <b>SARCOMA de partes moles</b>.<br>As erradas tropeçam na segunda pergunta: a <b>B</b> transforma os dois primeiros em malignos; a <b>C</b> chama o terceiro de “papiloma conjuntivo”, termo que não existe; a <b>D</b> inventa “adenoma escamoso” e “adenocarcinoma fusiforme”, misturando raízes incompatíveis.<br>Repare que o <b>eixo fibrovascular</b> é o detalhe que caracteriza o papiloma: cada projeção digitiforme tem um pedículo de conjuntivo com vasos, revestido por epitélio.",
+   "opts": [
+    "Adenoma tubular de cólon; Papiloma escamoso; Sarcoma de partes moles.",
+    "Adenocarcinoma de cólon; Carcinoma escamoso; Carcinoma indiferenciado.",
+    "Pólipo hiperplásico de cólon; Carcinoma basocelular; Papiloma conjuntivo.",
+    "Carcinoma in situ de cólon; Adenoma escamoso; Adenocarcinoma fusiforme."
+   ],
+   "ans": 0,
+   "official": "A"
+  },
+  {
+   "type": "mc",
+   "id": "T31-12",
+   "prova": "T31",
+   "pos": "12",
+   "ord": 12,
+   "topic": "MIC",
+   "enun": "Paciente masculino, 42 anos, com dor óssea persistente no fêmur direito, emagrecimento e massa endurecida e mal delimitada na <b>região diafisária</b>. A imagem evidencia lesão expansiva com destruição cortical e extensão para partes moles; a TC de tórax revela múltiplos nódulos pulmonares. A biópsia confirmou <b>osteossarcoma</b>.<br><b>Marque a alternativa que contém achados microscópicos característicos dessa neoplasia.</b>",
+   "com": "O osteossarcoma é uma neoplasia <b>mesenquimal PRODUTORA DE MATRIZ</b> — no caso, <b>matriz óssea (osteoide)</b> depositada pelas próprias células neoplásicas. Esse é o critério diagnóstico: não basta a matriz estar presente, a <b>célula tumoral precisa produzi-la</b>.<br>Cada distrator aponta para outro tipo histológico, e vale usá-los como revisão rápida:<br>• <b>Sal com pimenta</b> → <b>neuroendócrina</b>;<br>• <b>Pequenas, redondas e azuis com rosetas</b> → <b>blastematosa</b>;<br>• <b>Proteínas de adesão e ancoragem</b> → <b>epitelial</b> (são as junções que mantêm as células justapostas).<br>Note um detalhe do caso: a localização é <b>diafisária</b>, menos típica que a metafisária clássica, e o paciente tem 42 anos — o osteossarcoma tem um segundo pico em adultos, frequentemente secundário (doença de Paget, radioterapia prévia). E os <b>nódulos pulmonares</b> confirmam a via preferencial dos sarcomas: a <b>hematogênica</b>.",
+   "opts": [
+    "Células com cromatina nuclear heterogênea, em aspecto de “sal com pimenta”.",
+    "Produção de matriz extracelular.",
+    "Células pequenas, redondas e azuis com formação de estruturas rosetoides.",
+    "Produção de proteínas de adesão e ancoragem."
+   ],
+   "ans": 1,
+   "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T31-13",
+   "prova": "T31",
+   "pos": "13",
+   "ord": 13,
+   "topic": "MIC",
+   "enun": "Mulher de 31 anos com <b>massa cística ovariana de 7,5 cm</b>, de superfície lisa e sem aderências. Macroscopia: cística, preenchida por <b>material piloso</b>. Microscopia: epitélio escamoso, epitélio glandular colunar, epitélio respiratório, cartilagem, tecido conjuntivo fibroso, tecido nervoso e neurônios — <b>todos bem diferenciados</b>, dos três folhetos embrionários.<br><b>É correto afirmar que se trata de uma neoplasia:</b>",
+   "com": "Duas decisões:<br><b>Origem</b> — tecidos dos <b>três folhetos embrionários</b> indicam células <b>GERMINATIVAS totipotentes</b> do ovário. Não é blastematosa (que vem de células embrionárias de <b>um</b> tecido precursor) nem mista.<br><b>Comportamento</b> — <b>todos os tecidos bem diferenciados</b> → <b>MADURO</b>, portanto benigno.<br>O que distingue maduro de imaturo é a presença de <b>tecido imaturo, de aspecto embrionário</b> (em geral neuroectoderma), que define o <b>teratoma imaturo</b>, maligno. Aqui não há nenhum.<br>A alternativa D merece atenção: o <b>carcinossarcoma</b> realmente tem componente epitelial e mesenquimal, mas é um <b>tumor misto maligno</b> com os dois componentes <b>neoplásicos e atípicos</b> — não um tumor com tecidos maduros de três folhetos.<br>Macroscopicamente, o teratoma maduro é o <b>cisto dermoide</b>: cavidade com pelos, sebo, dentes e cartilagem.",
+   "opts": [
+    "Blastematosa, denominada teratoma imaturo.",
+    "Blastematosa, denominada teratoma maligno.",
+    "De células germinativas, denominada teratoma maduro.",
+    "Mista, denominada carcinossarcoma, já que apresenta constituintes epiteliais e mesenquimais."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T31-14",
+   "prova": "T31",
+   "pos": "14",
+   "ord": 14,
+   "topic": "IMU",
+   "enun": "Paciente com glioblastoma apresenta piora clínica. A análise metabólica do microambiente mostra <b>lactato elevado, pH 6,3, baixa disponibilidade de glicose</b> para células infiltrantes e <b>ausência quase completa de atividade citotóxica de T CD8+ e NK</b>. A imuno-histoquímica mostra <b>MHC-I normal</b> e <b>ausência de PD-L1</b>.<br><b>Qual mecanismo de escape tumoral melhor explica a falha da resposta imune?</b>",
+   "com": "O enunciado <b>fecha as outras portas de propósito</b>, e esse é o método para resolver:<br>• <b>MHC-I normal</b> → elimina a falha de apresentação (alternativa B);<br>• <b>PD-L1 ausente</b> → elimina o eixo PD-1/PD-L1 (alternativa D);<br>• Nada indica expansão de Treg (alternativa A).<br>Sobra o que o caso descreve em detalhe: <b>lactato alto, pH 6,3 e glicose baixa</b> — o <b>efeito Warburg</b> levado ao extremo. A acidificação do microambiente <b>inibe diretamente a função efetora de linfócitos T e NK</b>, e a competição por glicose ainda deixa as células imunes sem substrato (“fome metabólica”).<br>É um mecanismo de evasão <b>puramente metabólico</b>, sem envolver nenhuma molécula de checkpoint — e explica por que esse tumor não responderia a anti-PD-1.<br>Quando o enunciado lista o que está <b>normal ou ausente</b>, ele está eliminando alternativas para você. Leia essas informações como parte da resposta.",
+   "opts": [
+    "Transformação dos linfócitos T em células Treg induzida pelo tumor.",
+    "Falha de apresentação antigênica por perda de HLA-A e HLA-B.",
+    "Inibição de células T por acidose tumoral decorrente do metabolismo glicolítico exacerbado.",
+    "Bloqueio direto da citotoxicidade por PD-L1 tumoral, levando a exaustão T."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T31-15",
+   "prova": "T31",
+   "pos": "15",
+   "ord": 15,
+   "topic": "IMU",
+   "enun": "Paciente adulto jovem iniciou quimioterapia após diagnóstico de leucemia aguda. O oncologista explicou que parte do esquema atua <b>impedindo a síntese de nucleotídeos</b>, levando à interrupção da <b>fase S</b> do ciclo celular.<br><b>Considerando o princípio farmacológico envolvido, essa classe de quimioterápicos age principalmente por:</b>",
+   "com": "A descrição é a dos <b>ANTIMETABÓLITOS</b>: fármacos que <b>mimetizam substratos</b> das vias de síntese de nucleotídeos e <b>bloqueiam enzimas</b> necessárias à replicação. Sem nucleotídeos, a célula trava na <b>fase S</b>.<br>São <b>ciclo-específicos de fase S</b> — por isso atingem preferencialmente tumores de alta proliferação, como as leucemias agudas. Exemplos: <b>metotrexato</b> (inibe a di-hidrofolato redutase), <b>5-fluorouracil</b> (inibe a timidilato sintase), <b>citarabina</b>, <b>6-mercaptopurina</b>.<br>Cada distrator é outra classe, e vale guardar o conjunto:<br>• <b>Intercalar-se e gerar radicais livres</b> → <b>antraciclinas</b> (doxorrubicina);<br>• <b>Ligações cruzadas no DNA</b> → <b>alquilantes</b> e <b>platinas</b>;<br>• <b>Bloquear o fuso mitótico</b> → <b>alcaloides da vinca</b> e <b>taxanos</b> (fase M).",
+   "opts": [
+    "Intercalar-se entre as bases nitrogenadas e produzir radicais livres.",
+    "Interferir em processos bioquímicos necessários para replicação do DNA.",
+    "Promover ligações covalentes entre cadeias de DNA, gerando pontes cruzadas.",
+    "Bloquear a formação do fuso mitótico, provocando falha na anáfase."
+   ],
+   "ans": 1,
+   "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T31-16",
+   "prova": "T31",
+   "pos": "16",
+   "ord": 16,
+   "topic": "MIC",
+   "enun": "Paciente masculino de 25 anos com aumento progressivo de volume cervical, disfagia e rouquidão. Massa <b>endurecida, pouco delimitada, fixa</b> na tireoide, de <b>crescimento rápido</b>, com linfonodomegalias, necrose e invasão de estruturas adjacentes. A biópsia revela células <b>altamente pleomórficas</b>, núcleos grandes e irregulares, numerosas mitoses e necrose extensa. O padrão histológico é <b>indiferenciado, sem características de diferenciação folicular ou papilífera</b>.<br><b>Diante do quadro, é possível afirmar que se trata de:</b>",
+   "com": "A frase decisiva é <b>“padrão indiferenciado, sem características de diferenciação folicular ou papilífera”</b>: a neoplasia perdeu de tal forma a semelhança com o tecido de origem que <b>não é possível reconhecê-lo</b> à microscopia. Isso define <b>ANAPLASIA</b>.<br>Some os sinais de altíssima agressividade: crescimento rápido, massa fixa aos planos profundos, invasão, necrose extensa e numerosas mitoses.<br>Por que as outras não cabem: <b>teratomas</b> (maduro ou imaturo) teriam tecidos de <b>múltiplos folhetos</b> e são de células germinativas, não tireoidianos; <b>tumor misto benigno</b> contradiz a necrose, a invasão e as mitoses.<br>Na prática, o <b>carcinoma anaplásico de tireoide</b> é um dos tumores mais agressivos da medicina, com sobrevida em meses — bem diferente dos carcinomas <b>papilífero</b> e <b>folicular</b>, que são diferenciados e têm bom prognóstico.<br>Gatilhos de anaplasia na prova: <b>“indiferenciado”</b>, <b>“sem diferenciação reconhecível”</b> e <b>“necessidade de imuno-histoquímica para definir o tipo celular”</b>.",
+   "opts": [
+    "Teratoma maduro.",
+    "Teratoma imaturo.",
+    "Tumor misto benigno.",
+    "Carcinoma anaplásico."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T31-17",
+   "prova": "T31",
+   "pos": "17",
+   "ord": 17,
+   "topic": "CAR",
+   "enun": "Paciente de 56 anos com <b>linfoma de células B</b> com intensa expressão de <b>BCL-2</b> e baixa infiltração de linfócitos citotóxicos. A citogenética identifica a translocação <b>t(14;18)</b> envolvendo BCL2 e IGH. No microambiente há altos níveis de IL-10, aumento de Treg e reduzida atividade efetora de T CD8+ <b>mesmo após estímulos pró-apoptóticos in vitro</b>.<br><b>Qual mecanismo explica com maior precisão a capacidade desse tumor de escapar à resposta imune?</b>",
+   "com": "A <b>t(14;18)</b> coloca o <b>BCL2</b> sob o promotor forte da <b>cadeia pesada de imunoglobulina (IGH)</b> — mesmo mecanismo de troca de promotor da t(8;14) do Burkitt, mas com outro gene. O resultado é <b>superexpressão contínua de BCL-2</b>.<br>O <b>BCL-2 é ANTIapoptótico</b>: bloqueia a via <b>INTRÍNSECA (mitocondrial)</b>, impedindo que BAX e BAK permeabilizem a mitocôndria. A célula sobrevive <b>mesmo recebendo sinais de morte</b> — e o enunciado confirma isso ao dizer que os CD8+ falham <b>“mesmo após estímulos pró-apoptóticos in vitro”</b>.<br>A alternativa A é a armadilha: ela acerta a ideia de bloqueio apoptótico, mas erra a via — o BCL-2 atua na <b>intrínseca</b>, não na <b>extrínseca</b> (que é a dos receptores de morte Fas e TNFR).<br>As alternativas B e C descrevem mecanismos reais de evasão (acidose, inflamassoma), mas que não decorrem da t(14;18).<br>É a translocação do <b>linfoma folicular</b> — e um bom exemplo de que o câncer pode surgir não por proliferar mais, mas por <b>morrer menos</b>.",
+   "opts": [
+    "A t(14;18) reduz a via apoptótica extrínseca, favorecendo produção de citocinas imunossupressoras pelo microambiente.",
+    "A t(14;18) induz reprogramação metabólica, aumentando lactato e inibindo preferencialmente linfócitos T CD8+.",
+    "A t(14;18) impede a ativação do inflamassoma, diminuindo respostas pró-inflamatórias e facilitando expansão de Treg.",
+    "A t(14;18) leva à expressão contínua de BCL-2, permitindo sobrevivência prolongada das células tumorais mesmo sob estresse imunológico citotóxico."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T31-18",
+   "prova": "T31",
+   "pos": "18",
+   "ord": 18,
+   "topic": "MIC",
+   "enun": "Criança de 2 anos com <b>diarreia aquosa</b>, sudorese intensa, perda de peso e <b>rubor facial súbito</b>. A ultrassonografia mostra massa sólida na região ileal, e o diagnóstico foi de <b>tumor neuroendócrino intestinal</b>.<br><b>Qual das alternativas apresenta achado(s) microscópico(s) característico(s) desse tipo histológico?</b>",
+   "com": "A <b>cromatina em “sal com pimenta”</b> — finamente granular, com alternância de pontos claros e escuros — é a marca das neoplasias <b>NEUROENDÓCRINAS</b>, e praticamente não aparece em outro tipo.<br>A clínica reforça: <b>diarreia aquosa e flushing</b> compõem a <b>síndrome carcinoide</b>, por secreção de serotonina.<br>Os três distratores são outros tipos histológicos, e aparecem juntos em várias provas:<br>• <b>Blocos celulares e disceratose</b> → epitelial de <b>revestimento</b>;<br>• <b>Pequenas, redondas e azuis com rosetas</b> → <b>blastematosa</b>;<br>• <b>Precisa de imuno-histoquímica para definir</b> → <b>anaplásica</b>.<br>Cuidado com a alternativa C neste caso específico: em criança pequena com massa abdominal, a resposta instintiva seria “blastematosa” — mas o enunciado <b>já deu o diagnóstico</b> de tumor neuroendócrino. Quando o diagnóstico vem pronto, a questão é só sobre a <b>morfologia correspondente</b>.",
+   "opts": [
+    "Células neoplásicas formando blocos celulares e disceratose.",
+    "Células neoplásicas com cromatina em aspecto de sal com pimenta.",
+    "Células neoplásicas pequenas, redondas e azuis formando estruturas rosetoides.",
+    "Células ora isoladas, ora formando blocos, com necessidade de imuno-histoquímica para definição do tipo celular."
+   ],
+   "ans": 1,
+   "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T31-19",
+   "prova": "T31",
+   "pos": "19",
+   "ord": 19,
+   "topic": "CON",
+   "enun": "<b>Analise os casos:</b><br><b>1.</b> Paciente de 30 anos com lesão em mandíbula. Imagem: cavidade bem delimitada, <b>única</b>, <b>revestida por epitélio fino</b>, sem septações internas.<br><b>2.</b> Paciente de 50 anos com coleções pancreáticas pós-pancreatite aguda. Imagem: cavidades <b>sem revestimento epitelial</b>, delimitadas por tecido de granulação e fibrose.<br><b>3.</b> Paciente de 60 anos com pólipo colônico. Endoscopia: pólipo com <b>base larga</b>.<br><b>Qual a nomenclatura correta para cada lesão, respectivamente?</b>",
+   "com": "Cada caso traz a palavra que define o termo:<br><b>1.</b> Cavidade <b>revestida por epitélio</b> = <b>CISTO</b>; <b>única, sem septações</b> = <b>UNILOCULAR</b>.<br><b>2.</b> Cavidades <b>SEM revestimento epitelial</b> = <b>PSEUDOCISTOS</b>. O pseudocisto pancreático pós-pancreatite é o exemplo clássico: delimitado por tecido de granulação e fibrose, não por epitélio.<br><b>3.</b> Pólipo de <b>base larga</b> = <b>SÉSSIL</b>. Com haste estreita, seria <b>pediculado</b>.<br>Repare que a <b>A</b> acerta os dois primeiros e erra só o terceiro, e a <b>B</b> acerta o primeiro e o terceiro e erra o segundo. Em questão de correlação, confira <b>os três</b> antes de marcar.<br>A distinção cisto/pseudocisto tem peso clínico: o <b>pseudocisto pancreático</b> pode regredir espontaneamente, enquanto cistos verdadeiros com epitélio podem ser neoplásicos e exigem investigação.",
+   "opts": [
+    "1. Cisto unilocular; 2. Pseudocistos; 3. Pólipo pediculado.",
+    "1. Cisto unilocular; 2. Cisto multilocular; 3. Pólipo séssil.",
+    "1. Cisto multilocular; 2. Cistos uniloculares; 3. Pólipo pediculado.",
+    "1. Cisto unilocular; 2. Pseudocistos; 3. Pólipo séssil."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T31-20",
+   "prova": "T31",
+   "pos": "20",
+   "ord": 20,
+   "topic": "IMU",
+   "enun": "Em tumores sólidos, frequentemente usa-se uma <b>combinação de quimioterápicos</b> para reduzir o risco de resistência e aumentar a eficácia. A inclusão de fármacos que causam <b>dano direto ao DNA</b>, muitas vezes <b>independentemente da fase do ciclo celular</b>, contribui para esse objetivo porque essas drogas:",
+   "com": "A expressão <b>“independentemente da fase do ciclo celular”</b> define a classe: são os <b>CICLO-INESPECÍFICOS</b> — alquilantes, platinas, antraciclinas. Eles danificam o DNA <b>onde quer que a célula esteja</b>, inclusive em <b>G0</b>.<br>É justamente isso que os torna úteis na combinação: os <b>ciclo-específicos</b> (antimetabólitos em S, taxanos em M) só atingem células que estão naquela fase, deixando escapar as quiescentes. Combinar as duas classes <b>cobre populações tumorais em momentos proliferativos diferentes</b> e reduz a chance de um clone sobreviver.<br>Erros:<br>• <b>A</b> se contradiz — hiperestimular vias <b>ANTI</b>apoptóticas <b>reduziria</b> a morte celular;<br>• <b>B</b> descreve os antimitóticos, que são ciclo-específicos de fase M;<br>• <b>C</b> afirma ação <b>somente na mitose</b>, o oposto do enunciado.<br>O princípio geral da poliquimioterapia: <b>mecanismos diferentes, fases diferentes e toxicidades não sobrepostas</b>.",
+   "opts": [
+    "Promovem hiperestimulação das vias antiapoptóticas, aumentando morte celular.",
+    "Desestabilizam microtúbulos celulares, impedindo a separação cromossômica.",
+    "Atuam somente durante a mitose, aumentando a letalidade tumoral em divisões sucessivas.",
+    "São capazes de atingir células em diferentes momentos proliferativos, causando lesões irreparáveis."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T31-21",
+   "prova": "T31",
+   "pos": "21",
+   "ord": 21,
+   "topic": "MIC",
+   "enun": "Mulher de 56 anos, em terapia de reposição hormonal, sem história familiar de câncer de mama, nota <b>nódulo firme de 1,3 cm</b> no quadrante superior externo da mama esquerda, de <b>limites relativamente bem definidos</b>, indolor, sem retração de pele. A biópsia por agulha grossa revela o que está apresentado na imagem.<br><b>Com base no caso e na imagem, podemos afirmar que a paciente:</b>",
+   "com": "A mama é uma <b>glândula</b>, então a neoplasia que dela se origina é <b>epitelial GLANDULAR</b>. Na imagem, a proliferação forma <b>túbulos</b> — daí o <b>padrão tubular</b>.<br>Por que as outras caem:<br>• <b>D</b> — <b>epitelial de revestimento, padrão basaloide</b> seria carcinoma basocelular, lesão <b>de pele</b>. Não existe esse padrão como diagnóstico primário de mama;<br>• <b>B</b> — não há descrição nem de cavidade cística nem de padrão papilar;<br>• <b>C</b> — <b>hiperplasia</b> não forma <b>nódulo delimitado e palpável</b> de 1,3 cm; é um aumento difuso do número de células, e a imagem mostra proliferação neoplásica.<br>Um detalhe clínico que vale notar: limites <b>relativamente bem definidos</b> e ausência de retração não excluem malignidade — alguns carcinomas, sobretudo os de baixo grau, podem se apresentar assim. O diagnóstico vem da <b>histologia</b>, não da palpação.<br>E a <b>terapia de reposição hormonal</b> é fator de risco reconhecido para câncer de mama, por estímulo estrogênico prolongado.",
+   "opts": [
+    "Apresenta uma neoplasia epitelial glandular, padrão tubular.",
+    "Apresenta uma lesão cística, padrão papilar.",
+    "Apresenta uma hiperplasia de glândula mamária, associada à terapia de reposição hormonal.",
+    "Apresenta uma neoplasia epitelial de revestimento, padrão basaloide."
+   ],
+   "ans": 0,
+   "official": "A",
+   "img": [
+    "img/t31-q21.jpg"
+   ]
+  },
+  {
+   "type": "mc",
+   "id": "T31-22",
+   "prova": "T31",
+   "pos": "22",
+   "ord": 22,
+   "topic": "IMU",
+   "enun": "Durante o seguimento de um paciente em quimioterapia para câncer colorretal, a resposta ao esquema diminuiu progressivamente. A avaliação molecular revelou <b>aumento na expressão de proteínas de efluxo</b> e <b>maior atividade de enzimas de reparo de danos ao DNA</b>.<br><b>Essa redução de eficácia se explica principalmente por:</b>",
+   "com": "O enunciado descreve <b>dois mecanismos de resistência somados</b>, e a alternativa correta precisa contemplar os dois:<br>• <b>Proteínas de efluxo</b> (glicoproteína-P, MDR1) <b>bombeiam o fármaco para fora</b> da célula → <b>diminuem a concentração intracelular</b>. Como atuam sobre drogas de estruturas variadas, geram <b>resistência MÚLTIPLA</b>, inclusive a fármacos nunca usados;<br>• <b>Enzimas de reparo</b> aumentadas <b>revertem as lesões</b> causadas pelo tratamento.<br>Só a alternativa C cobre os dois — note que ela praticamente traduz o enunciado: “diminuem a concentração” (efluxo) e “revertem suas lesões” (reparo).<br>As demais invertem a lógica: <b>D</b> diz <b>aumento</b> da sensibilidade (seria mais resposta, não menos); <b>A</b> e <b>B</b> propõem mudanças de ciclo que não explicam nem o efluxo nem o reparo.<br>Os principais mecanismos de resistência a conhecer: <b>efluxo</b>, <b>reparo aumentado</b>, <b>inativação metabólica do fármaco</b>, <b>alteração do alvo</b> e <b>bloqueio da apoptose</b>.",
+   "opts": [
+    "Estímulo das células tumorais a permanecerem mais tempo na fase M do ciclo celular.",
+    "Amplificação de vias metabólicas que reduzem a necessidade de proliferação celular.",
+    "Mecanismos celulares que diminuem a concentração intracelular das drogas e revertem suas lesões.",
+    "Aumento da sensibilidade das células tumorais aos sinais apoptóticos."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T31-23",
+   "prova": "T31",
+   "pos": "23",
+   "ord": 23,
+   "topic": "MET",
+   "enun": "Homem de 62 anos, tabagista há 40 anos, com massa de 4,5 cm no lobo superior direito, invasão de pleura e linfonodomegalias mediastinais. A biópsia demonstrou <b>carcinoma escamoso</b>, e exames de imagem mostraram lesões secundárias compatíveis com metástases.<br><b>Sobre os mecanismos de formação de metástase, é CORRETO afirmar que:</b>",
+   "com": "As <b>MMPs</b> degradam colágeno, laminina e fibronectina, abrindo caminho pela <b>membrana basal</b> e pelo conjuntivo intersticial — por isso seu aumento <b>favorece</b> a invasão e a metástase.<br>As três alternativas erradas fazem exatamente a <b>mesma inversão</b>: pegam um mecanismo que <b>dificulta</b> a metástase e dizem que a favorece.<br>• <b>TIMPs</b> são os <b>inibidores</b> das MMPs — aumentá-los <b>freia</b> a invasão;<br>• <b>Anoiquia</b> é a apoptose por perda de ancoragem — ela <b>mata</b> a célula desgarrada, e a metastática precisa <b>escapar</b> dela;<br>• <b>Caderinas</b> mantêm a <b>coesão</b> entre as células — é a <b>redução</b> da E-caderina que solta a célula do tumor primário.<br>Esta é a questão que mais se repete entre as turmas, sempre com as mesmas quatro opções. Se você guardar que <b>só a MMP aumenta na direção da metástase</b>, acerta em qualquer versão.",
+   "opts": [
+    "Expressão aumentada de TIMPs favorece a formação de metástases.",
+    "Apoptose por anoiquia favorece a formação de metástases.",
+    "Expressão aumentada de caderinas favorece a formação de metástases.",
+    "Expressão aumentada de metaloproteinases favorece a formação de metástases."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T31-24",
+   "prova": "T31",
+   "pos": "24",
+   "ord": 24,
+   "topic": "MIC",
+   "enun": "As neoplasias podem ser classificadas microscopicamente de acordo com características citológicas, nucleares e arquiteturais.<br><b>Assinale a alternativa que contém característica(s) que identifica(m) neoplasias EPITELIAIS.</b>",
+   "com": "O que define a família <b>epitelial</b> é a <b>COESÃO</b>: as células se mantêm justapostas por <b>moléculas de adesão e ancoragem</b> — caderinas, desmossomos, junções aderentes. É daí que vêm os blocos e ninhos celulares típicos.<br>Por que as outras não servem:<br>• <b>A</b> — <b>lençóis</b> de células são o oposto: indicam células <b>sem coesão</b>, característica das <b>hematopoéticas</b>;<br>• <b>B</b> — <b>invasão</b> define <b>malignidade</b>, não tipo histológico. Qualquer tumor maligno invade;<br>• <b>D</b> — é a armadilha mais fina: as <b>citoqueratinas</b> são mesmo epiteliais, mas a <b>produção de matriz</b> é <b>mesenquimal</b>. Um item errado derruba a alternativa inteira.<br>Essa pergunta é a recíproca de outra que cai muito: “qual característica identifica neoplasias <b>mesenquimais</b>?” — e aí a resposta seria <b>produção de matriz</b> e células <b>fusiformes</b>.",
+   "opts": [
+    "Lençóis de células em meio a desmoplasia.",
+    "Invasão de estruturas adjacentes.",
+    "Presença de moléculas de adesão e ancoragem.",
+    "Produção de matriz e citoqueratinas."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T31-25",
+   "prova": "T31",
+   "pos": "25",
+   "ord": 25,
+   "topic": "MIC",
+   "enun": "Homem de 70 anos com anemia, perda de peso e dor óssea. A biópsia de medula óssea revelou infiltração por <b>plasmócitos anormais</b>, característicos do <b>mieloma múltiplo</b>. O paciente apresentou anemia pela substituição da medula, dor óssea e hipercalcemia pela ativação osteoclástica, e produção excessiva de imunoglobulina anômala.<br><b>Qual a descrição microscópica mais provável dessa neoplasia?</b>",
+   "com": "O mieloma é uma neoplasia de <b>plasmócitos</b>, portanto <b>HEMATOPOÉTICA</b> — e as células do sangue <b>não aderem umas às outras</b>, formando <b>lençóis</b> difusos em vez de blocos ou glândulas.<br>O detalhe que confirma plasmócito é o <b>núcleo EXCÊNTRICO</b>, empurrado para a periferia pelo <b>retículo endoplasmático abundante</b> — afinal, a função do plasmócito é produzir imunoglobulina em grande quantidade, o que explica também o pico monoclonal do caso.<br>Os distratores percorrem as outras famílias: <b>estoriforme com fusiformes</b> → mesenquimal; <b>blocos com disceratose e desmoplasia</b> → epitelial de revestimento; <b>ducto-acinar</b> → epitelial glandular.<br>Vale guardar a tétrade clínica do mieloma pelo mnemônico <b>CRAB</b>: <b>C</b>álcio alto · <b>R</b>enal (insuficiência) · <b>A</b>nemia · <b>B</b>one (lesões ósseas líticas).",
+   "opts": [
+    "Lesão sólida, formada por <b>lençóis</b> de células neoplásicas com moderado pleomorfismo, núcleos maiores (cariomegalia), irregulares e <b>excêntricos</b>.",
+    "Lesão sólida de limites mal definidos e histoarquitetura estoriforme, composta por células fusiformes, com necrose, invasão e moderado pleomorfismo.",
+    "Lesão sólida, formada por blocos de células pleomórficas de limites intercelulares precisos, com necrose central e perda da polarização; disceratose, picnose e desmoplasia.",
+    "Estruturas ducto-acinares hiperplásicas, compostas por múltiplas camadas de células pleomórficas, permeadas por infiltrado inflamatório leve e discreta desmoplasia."
+   ],
+   "ans": 0,
+   "official": "A"
+  },
+  {
+   "type": "mc",
+   "id": "T32-1",
+   "prova": "T32",
+   "pos": "1",
+   "ord": 1,
+   "topic": "MIC",
+   "enun": "Durante a avaliação histopatológica de uma lesão, observam-se as imagens abaixo, correspondentes a diferentes campos microscópicos em distintos aumentos.<br><b>Considerando exclusivamente os aspectos morfológicos, assinale a alternativa que melhor interpreta os achados.</b>",
+   "com": "A questão tem duas camadas, e é preciso acertar as duas: o <b>arranjo</b> e o <b>comportamento biológico</b>.<br>• <b>Arranjo</b>: <b>feixes entrecruzados</b> de células fusiformes com núcleos alongados → músculo liso.<br>• <b>Comportamento</b>: <b>cromatina fina, baixo índice mitótico e ausência de atipias significativas</b> → <b>BENIGNO</b>, portanto <b>leiomioma</b>.<br>A alternativa B é a armadilha principal: acerta o tecido (músculo liso) mas inverte o comportamento, descrevendo um <b>leiomiossarcoma</b> com pleomorfismo, necrose e mitoses atípicas — nada disso está na lâmina.<br>As outras duas erram o <b>arranjo</b>: <b>espinha de peixe</b> é fibrossarcoma; <b>estoriforme</b> (roda de carroça) é dermatofibrossarcoma.<br>Método para essas questões: identifique primeiro o <b>padrão arquitetural</b>, depois procure as <b>atipias</b>. O padrão dá o tecido; as atipias dão o sufixo (-oma ou -sarcoma).",
+   "opts": [
+    "Proliferação de células fusiformes organizadas em <b>feixes entrecruzados</b>, com núcleos alongados, cromatina fina, <b>baixo índice mitótico e ausência de atipias significativas</b>, compatível com <b>leiomioma</b>.",
+    "Proliferação de células fusiformes altamente pleomórficas, com necrose extensa e numerosas mitoses atípicas, compatível com leiomiossarcoma.",
+    "Padrão de arranjo celular em espinha de peixe, com feixes fusocelulares paralelos alternando em ângulos regulares, típico de fibrossarcoma.",
+    "Padrão estoriforme, com células fusiformes irradiando de pontos centrais em “rodas de carroça”, característico de tumores fibro-histiocitários."
+   ],
+   "ans": 0,
+   "official": "A",
+   "img": [
+    "img/t32-q01.jpg"
+   ]
+  },
+  {
+   "type": "mc",
+   "id": "T32-2",
+   "prova": "T32",
+   "pos": "2",
+   "ord": 2,
+   "topic": "MIC",
+   "enun": "Criança de 3 anos com massa abdominal <b>retroperitoneal</b>, sólida e parcialmente calcificada, na região da <b>glândula adrenal esquerda</b>. O laudo descreve: <i>“proliferação difusa de células <b>pequenas, arredondadas e hipercromáticas</b>, com escasso citoplasma e <b>elevada relação núcleo/citoplasma</b>. Extensas áreas de necrose, numerosas figuras de mitose e apoptose, além de formação de <b>estruturas rosetoides</b>.”</i><br><b>Qual o diagnóstico mais provável?</b>",
+   "com": "Todos os elementos apontam para <b>neoplasia BLASTEMATOSA</b> — no caso, um <b>neuroblastoma</b>, originado da medula adrenal:<br>• <b>Pequenas, arredondadas, hipercromáticas, com escasso citoplasma</b> → é a definição dos “small round blue cell tumors”;<br>• <b>Alta relação núcleo:citoplasma</b> → explica a basofilia intensa (o azul da hematoxilina domina);<br>• <b>Estruturas rosetoides</b> → no neuroblastoma, as rosetas de <b>Homer Wright</b>;<br>• <b>Criança de 3 anos</b> com massa retroperitoneal adrenal → epidemiologia típica.<br>Por que não as outras: <b>neuroendócrina</b> teria “sal com pimenta”; <b>anaplásica</b> não teria padrão reconhecível e exigiria imuno-histoquímica; <b>hematopoética</b> formaria <b>lençóis</b>, não rosetas.<br>O grupo completo dos blastomas da infância: <b>neuroblastoma</b> (adrenal/cadeia simpática), <b>nefroblastoma</b> (rim), <b>retinoblastoma</b> (olho), <b>meduloblastoma</b> (cerebelo) e <b>hepatoblastoma</b>.",
+   "opts": [
+    "Neoplasia neuroendócrina.",
+    "Neoplasia anaplásica.",
+    "Neoplasia hematopoiética.",
+    "Neoplasia blastematosa."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T32-3",
+   "prova": "T32",
+   "pos": "3",
+   "ord": 3,
+   "topic": "MIC",
+   "enun": "Durante a avaliação histopatológica de um <b>nódulo pulmonar ressecado</b> de um paciente com <b>lesão cutânea prévia</b>, são apresentados diferentes campos microscópicos. As setas <b>A</b> e <b>B</b> destacam estruturas celulares e áreas teciduais relevantes.<br><b>Com base nos achados morfológicos, assinale a alternativa correta.</b>",
+   "com": "O contexto já aponta o caminho: <b>lesão cutânea prévia</b> + <b>nódulo pulmonar</b> = suspeita de <b>metástase</b>, e o pulmão é um dos dois sítios mais comuns.<br>As setas destacam os dois elementos que definem <b>alto grau</b>:<br>• <b>Figuras de mitose</b> (atividade proliferativa acelerada);<br>• <b>Necrose</b> — o “dano tecidual secundário” da alternativa, que ocorre porque o tumor cresce mais rápido do que sua vascularização consegue acompanhar.<br>As três alternativas erradas negam a malignidade de formas diferentes: <b>crescimento lento</b> (A), <b>alterações reacionais benignas</b> (B) e <b>processo inflamatório crônico</b> (D).<br>Note o contraste com a questão da broncopneumonia em outra prova: lá a lâmina <b>desmentia</b> a suspeita clínica de metástase; aqui ela <b>confirma</b>. A regra é a mesma nos dois casos — <b>quem decide é a lâmina</b>, não a história.",
+   "opts": [
+    "Os achados sugerem lesão pulmonar de crescimento lento, com baixa atividade celular e preservação tecidual.",
+    "As estruturas destacadas representam alterações reacionais benignas, sem relação com comportamento neoplásico agressivo.",
+    "Os achados morfológicos indicam <b>neoplasia maligna de alto grau</b>, com comportamento proliferativo acelerado e <b>áreas de dano tecidual secundário</b> ao crescimento tumoral.",
+    "Os achados são compatíveis com processo inflamatório crônico, sem evidências de proliferação celular significativa ou dano tecidual associado."
+   ],
+   "ans": 2,
+   "official": "C",
+   "img": [
+    "img/t32-q03.jpg"
+   ]
+  },
+  {
+   "type": "mc",
+   "id": "T32-4",
+   "prova": "T32",
+   "pos": "4",
+   "ord": 4,
+   "topic": "MET",
+   "enun": "Homem de 63 anos com massa abdominal palpável e perda ponderal. A TC evidencia lesão <b>retroperitoneal</b> grande, sólida, bem delimitada. A biópsia revela proliferação de <b>células fusiformes atípicas</b>, com <b>abundante matriz extracelular</b> e <b>ausência de marcadores epiteliais</b> na imuno-histoquímica.<br><b>Esses achados são compatíveis com qual tipo de neoplasia e qual o mecanismo de disseminação metastática mais característico, respectivamente?</b>",
+   "com": "Três achados fecham o tipo histológico:<br>• <b>Células fusiformes</b> → mesenquimal;<br>• <b>Abundante matriz extracelular</b> → mesenquimal;<br>• <b>Ausência de marcadores epiteliais</b> (citoqueratinas negativas) → exclui carcinoma.<br>Logo, <b>SARCOMA de partes moles</b>, e o retroperitônio é sítio clássico.<br>A segunda metade é a regra das vias: <b>sarcomas disseminam preferencialmente por via HEMATOGÊNICA</b>, chegando sobretudo ao <b>pulmão</b> — primeiro leito capilar após a veia cava. Os <b>carcinomas</b> é que preferem a via <b>linfática</b>.<br>Por que as outras: <b>carcinoma</b> exigiria marcadores epiteliais positivos; <b>neuroendócrino</b> teria sal com pimenta; <b>linfoma</b> formaria lençóis, e a <b>transcelômica</b> é a via de ovário e estômago para o peritônio.<br>Em questões de duas partes, confira as duas — às vezes a via está certa e o tipo errado, ou o contrário.",
+   "opts": [
+    "Carcinoma; disseminação linfática.",
+    "Tumor neuroendócrino; disseminação perineural.",
+    "Sarcoma de partes moles; disseminação hematogênica.",
+    "Linfoma; disseminação transcelômica."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T32-5",
+   "prova": "T32",
+   "pos": "5",
+   "ord": 5,
+   "topic": "IMU",
+   "enun": "Paciente de 35 anos iniciou tratamento para linfoma com uma <b>combinação de medicamentos com mecanismos de ação distintos</b>. O oncologista explicou que a estratégia não foi escolhida apenas para aumentar a destruição tumoral, mas também para <b>reduzir a probabilidade de falha terapêutica</b>.<br><b>A principal justificativa biológica para essa abordagem é:</b>",
+   "com": "A <b>poliquimioterapia</b> se apoia em dois princípios, e a alternativa B traz os dois:<br>• <b>Cobertura do ciclo celular</b> — fármacos <b>ciclo-específicos</b> só atingem células na fase em que atuam (antimetabólitos em S, taxanos em M). Combinar classes diferentes, somadas aos <b>ciclo-inespecíficos</b>, alcança células em momentos proliferativos distintos, inclusive em <b>G0</b>;<br>• <b>Prevenção de resistência</b> — um clone que desenvolve resistência a um mecanismo dificilmente é resistente a todos ao mesmo tempo. A chance de resistência simultânea é o <b>produto</b> das probabilidades individuais, portanto muito menor.<br>Erros: <b>A</b> propõe o oposto do princípio (mesmo alvo = mesma via de resistência); <b>C</b> inverte a lógica da toxicidade — combina-se escolhendo fármacos com <b>toxicidades NÃO sobrepostas</b>, para poder usar doses plenas; <b>D</b> contradiz a farmacologia, já que células em <b>G0</b> são as <b>mais resistentes</b> à quimioterapia.",
+   "opts": [
+    "Garantir que todos os medicamentos atuem sobre o mesmo alvo molecular simultaneamente.",
+    "Atingir populações tumorais em diferentes fases do ciclo celular e dificultar o surgimento de clones resistentes.",
+    "Aumentar a exposição de tecidos normais aos medicamentos para reduzir a toxicidade individual.",
+    "Permitir que apenas células em repouso sejam eliminadas."
+   ],
+   "ans": 1,
+   "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T32-6",
+   "prova": "T32",
+   "pos": "6",
+   "ord": 6,
+   "topic": "MET",
+   "enun": "Mulher de 62 anos com carcinoma ductal invasivo de mama apresenta múltiplos nódulos pulmonares. A biópsia revela células com <b>morfologia fusiforme, perda da coesão celular e ausência de formação glandular</b>. A imuno-histoquímica demonstra <b>perda de E-caderina e aumento de vimentina</b>, e a análise molecular mostra <b>superexpressão de SNAIL e TWIST</b>.<br><b>Qual processo biológico explica melhor o comportamento metastático observado?</b>",
+   "com": "O caso traz a <b>assinatura completa da transição epitélio-mesenquimal (TEM)</b>:<br>• <b>↓ E-caderina</b> (perde adesão) e <b>↑ vimentina</b> (ganha fenótipo mesenquimal);<br>• <b>SNAIL e TWIST</b>, os fatores de transcrição que comandam o programa;<br>• <b>Morfologia fusiforme</b> e <b>perda da formação glandular</b> — a célula epitelial deixou de parecer epitelial.<br>A alternativa D merece atenção especial: ela descreve <b>MMPs e TIMPs</b>, que são mecanismos <b>reais e corretos</b> da cascata metastática — mas correspondem a <b>outra etapa</b> (a degradação da matriz), e não aos marcadores que o caso apresenta. É a armadilha mais sofisticada da questão: estar certa em geral, mas não ser o que foi descrito.<br>As outras duas são processos distintos: <b>angiogênese</b> (B) e <b>senescência</b> (C) — e esta última, aliás, <b>reduz</b> a disseminação.<br>Leia sempre quais <b>marcadores</b> o enunciado dá: eles apontam a etapa exata.",
+   "opts": [
+    "Processo no qual células tumorais passam por reprogramação fenotípica que <b>reduz sua adesão e aumenta sua motilidade</b>, favorecendo a invasão e a metástase.",
+    "Processo pelo qual o tumor aumenta a formação de novos vasos sanguíneos, mediado por VEGF e HIF-1α, sem alterar marcadores epiteliais.",
+    "Processo em que células tumorais entram em parada proliferativa irreversível, associado ao encurtamento telomérico e ativação de p53 e p16.",
+    "Processo em que células tumorais aumentam a secreção de MMPs e reduzem a ação de TIMPs, facilitando a degradação da matriz extracelular."
+   ],
+   "ans": 0,
+   "official": "A"
+  },
+  {
+   "type": "mc",
+   "id": "T32-7",
+   "prova": "T32",
+   "pos": "7",
+   "ord": 7,
+   "topic": "MIC",
+   "enun": "Durante uma sessão de microscopia, um patologista analisa uma <b>lesão intestinal</b> corada por hematoxilina-eosina (imagens B e C) e por <b>PAS</b> (imagem A).<br><b>Considerando os critérios histomorfológicos necessários para o diagnóstico, assinale a alternativa que melhor descreve os achados.</b>",
+   "com": "A lesão é um <b>adenocarcinoma intestinal</b>, e a alternativa B reúne os critérios de <b>malignidade</b> em neoplasia glandular:<br>• <b>Invasão do estroma</b> pelas glândulas — o critério decisivo;<br>• <b>Perda da arquitetura</b> e da polaridade;<br>• <b>Estratificação nuclear</b> (núcleos em várias camadas, em vez da única camada basal normal);<br>• <b>Hipercromasia</b> e <b>↑ relação núcleo:citoplasma</b>.<br>O detalhe da coloração explica a imagem A: o <b>PAS</b> cora <b>mucopolissacarídeos</b>, evidenciando a <b>mucina intracitoplasmática</b> — e mucina confirma a <b>diferenciação glandular</b>.<br>Por que as outras: <b>A</b> e <b>C</b> descrevem lesões <b>benignas</b> (polaridade preservada, núcleos regulares, <b>sem invasão</b>) — seriam hiperplasia ou adenoma; <b>D</b> traz <b>paliçada</b> e <b>camada única</b>, que não combinam com adenocarcinoma invasivo.<br>Repare no contraste entre B e C: as duas falam de mucina, e o que as separa é a <b>invasão estromal</b>.",
+   "opts": [
+    "Aumento do número de glândulas revestidas por células colunares com núcleos uniformes, preservação da polaridade, discreta hiperplasia e manutenção da organização tecidual.",
+    "Presença de <b>glândulas irregulares infiltrando o estroma</b>, com perda da arquitetura tecidual, estratificação nuclear, hipercromasia, aumento da relação núcleo-citoplasma e <b>produção intracitoplasmática de mucina</b>.",
+    "Estruturas glandulares alongadas e ramificadas, revestidas por epitélio com maturação preservada, núcleos basais regulares e abundante mucina <b>sem evidência de invasão estromal</b>.",
+    "Estruturas glandulares com padrão mucossecretor, células organizadas em paliçada, núcleos alongados e hipercromáticos, dispostas em uma camada."
+   ],
+   "ans": 1,
+   "official": "B",
+   "img": [
+    "img/t32-q07.jpg"
+   ]
+  },
+  {
+   "type": "mc",
+   "id": "T32-8",
+   "prova": "T32",
+   "pos": "8",
+   "ord": 8,
+   "topic": "IMU",
+   "enun": "<b>Sobre os antígenos tumorais, analise as afirmativas:</b><br>I. Antígenos tumorais <b>exclusivos</b> são expressos apenas por células neoplásicas e não estão presentes em células normais do hospedeiro.<br>II. Antígenos <b>associados</b> a tumores podem ser encontrados em células normais, porém com expressão aumentada ou aberrante nas tumorais.<br>III. O <b>PSA e o CEA</b> são exemplos clássicos de antígenos tumorais <b>exclusivos</b>, uma vez que estão ausentes em tecidos normais.<br>IV. Antígenos tumorais exclusivos tendem a apresentar <b>maior imunogenicidade</b> do que os associados.",
+   "com": "<b>I, II e IV estão certas.</b><br><b>I e II</b> são as definições das duas classes.<br><b>IV</b> acrescenta a consequência imunológica: os <b>exclusivos são MAIS imunogênicos</b> porque o organismo nunca os viu antes — não houve <b>tolerância central</b> a eles no timo. Já os <b>associados</b> existem em tecido normal, então o sistema imune já foi educado a tolerá-los, e a resposta contra eles é fraca.<br><b>III é falsa</b>, e é o erro mais cobrado do tópico: <b>PSA e CEA são ANTÍGENOS ASSOCIADOS</b>. O <b>PSA</b> é produzido pela próstata normal (apenas em menor quantidade) e o <b>CEA</b> é <b>oncofetal</b> — proteína do feto reexpressa pelo tumor. Nenhum dos dois está ausente de tecidos normais.<br>É justamente por isso que esses marcadores <b>não servem para diagnóstico</b> nem para rastreamento isolado: servem para <b>monitorar</b> doença já conhecida.",
+   "opts": [
+    "I, II, III e IV.",
+    "III e IV.",
+    "I e II.",
+    "I, II e IV."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T32-9",
+   "prova": "T32",
+   "pos": "9",
+   "ord": 9,
+   "topic": "IMU",
+   "enun": "Durante o acompanhamento de um paciente com leucemia, observou-se que as células tumorais passaram a expressar intensamente uma <b>proteína de membrana capaz de exportar diferentes medicamentos</b> para o meio extracelular, com perda progressiva da resposta terapêutica.<br><b>A principal consequência biológica dessa alteração é:</b>",
+   "com": "A proteína descrita é uma <b>bomba de efluxo</b> — a <b>glicoproteína-P (MDR1/ABCB1)</b>, transportador dependente de ATP que <b>expulsa o fármaco</b> da célula.<br>A consequência é dupla, e a palavra-chave é <b>MÚLTIPLA</b>:<br>• A <b>concentração intracelular</b> do medicamento cai abaixo do nível citotóxico;<br>• Como a bomba reconhece <b>substratos estruturalmente variados</b>, a célula fica resistente a <b>vários fármacos ao mesmo tempo</b> — inclusive a drogas <b>nunca usadas</b> naquele paciente. É o fenótipo de <b>resistência a múltiplas drogas (MDR)</b>.<br>As três alternativas erradas invertem o efeito: <b>mais seletividade</b>, <b>mais entrada</b> e <b>mais apoptose</b> seriam, todos, <b>melhora</b> da resposta — o oposto do que o caso relata.<br>Vale conhecer os cinco mecanismos de resistência: <b>efluxo</b>, <b>reparo aumentado do DNA</b>, <b>inativação metabólica do fármaco</b>, <b>alteração do alvo molecular</b> e <b>bloqueio da apoptose</b>.",
+   "opts": [
+    "Aumento da seletividade dos medicamentos para células tumorais.",
+    "Redução da concentração intracelular dos fármacos, favorecendo resistência múltipla.",
+    "Aumento da entrada dos quimioterápicos na célula.",
+    "Amplificação da apoptose induzida pelos medicamentos."
+   ],
+   "ans": 1,
+   "official": "B"
+  },
+  {
+   "type": "mc",
+   "id": "T32-10",
+   "prova": "T32",
+   "pos": "10",
+   "ord": 10,
+   "topic": "CAR",
+   "enun": "Três pacientes com carcinoma mamário de perfis distintos. <b>Caso A:</b> triplo-negativo com mutações em <b>TP53 e BRCA1</b>. <b>Caso B:</b> superexpressão de <b>HER2</b> com ativação da via PI3K/AKT/mTOR. <b>Caso C:</b> tumor <b>ER+/PR+, Ki67 baixo</b> e crescimento lento.<br><b>Analise os itens:</b><br>I. O Caso A apresenta maior instabilidade genômica devido ao defeito em mecanismos de reparo do DNA relacionados ao BRCA1.<br>II. O Caso B apresenta maior ativação de sinalização proliferativa mediada por receptor de membrana.<br>III. O Caso C apresenta maior índice proliferativo e maior agressividade <b>devido ao Ki67 baixo</b>.<br>IV. O Caso B apresenta menor ativação proliferativa porque <b>HER2 atua como gene supressor tumoral</b>.",
+   "com": "<b>I e II estão certas.</b><br><b>I</b> — o <b>BRCA1</b> é gene de <b>reparo</b> (recombinação homóloga). Sua perda gera <b>instabilidade genômica</b>, e a associação com TP53 mutado agrava o quadro. É o perfil do triplo-negativo.<br><b>II</b> — o <b>HER2</b> é um <b>receptor de membrana</b> da família EGFR; sua superexpressão ativa <b>PI3K/AKT/mTOR</b> e <b>MAPK</b>, com forte sinalização proliferativa.<br><b>III é falsa</b> por uma contradição interna: o <b>Ki67</b> é marcador de <b>proliferação</b>, então <b>Ki67 BAIXO</b> significa índice proliferativo <b>BAIXO</b> e comportamento <b>menos</b> agressivo. A afirmativa conclui o oposto do seu próprio dado.<br><b>IV é falsa</b> pela classificação: o <b>HER2 é PROTO-ONCOGENE</b>, não supressor. Sua amplificação é <b>ganho</b> de função.<br>Os três perfis moleculares da mama, que valem como resumo: <b>triplo-negativo</b> (agressivo, ligado a BRCA1) · <b>HER2+</b> (alvo do trastuzumabe) · <b>luminal ER+/PR+</b> (indolente, responde à hormonioterapia).",
+   "opts": [
+    "I e II apenas.",
+    "III e IV apenas.",
+    "I e III apenas.",
+    "II e IV apenas."
+   ],
+   "ans": 0,
+   "official": "A"
+  },
+  {
+   "type": "mc",
+   "id": "T32-11",
+   "prova": "T32",
+   "pos": "11",
+   "ord": 11,
+   "topic": "CAR",
+   "enun": "Alterações epigenéticas podem participar da transformação neoplásica sem alterar a sequência de nucleotídeos. <b>Analise as assertivas:</b><br>I - Alterações epigenéticas podem contribuir para o desenvolvimento tumoral mesmo sem modificar diretamente a sequência do DNA.<br><b>PORQUE</b><br>II - A <b>hipometilação</b> de regiões promotoras pode <b>reduzir</b> a expressão de genes supressores tumorais relacionados ao reparo de DNA e apoptose.",
+   "com": "<b>I é verdadeira</b>: essa é justamente a definição de epigenética — alterar a <b>expressão</b> dos genes sem mudar a <b>sequência</b> do DNA.<br><b>II é FALSA</b>, e o erro está no sentido da metilação. A regra é simples: <b>METILAÇÃO SILENCIA</b>. Portanto:<br>• <b>HIPERmetilação</b> de promotor de <b>supressor tumoral</b> → <b>silencia</b> o supressor → favorece o câncer. <b>É isso que a afirmativa deveria dizer.</b><br>• <b>HIPOmetilação</b> → <b>AUMENTA</b> a expressão. Aplicada a um <b>proto-oncogene</b>, também favorece o câncer, mas por caminho oposto.<br>A assertiva II juntou <b>hipometilação</b> com <b>redução da expressão</b> — duas coisas incompatíveis.<br>Resposta: <b>I verdadeira, II falsa</b>.<br>Monte a tabela de dois lados e nenhuma versão dessa questão vai te pegar: <b>hipermetilação + supressor = câncer</b> · <b>hipometilação + proto-oncogene = câncer</b>. E lembre que, por serem <b>reversíveis</b>, essas alterações são alvo de fármacos desmetilantes.",
+   "opts": [
+    "As assertivas I e II são verdadeiras, e a II justifica a I.",
+    "As assertivas I e II são verdadeiras, mas a II não justifica a I.",
+    "A assertiva I é falsa e a II é verdadeira.",
+    "A assertiva I é verdadeira e a II é falsa."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T32-12",
+   "prova": "T32",
+   "pos": "12",
+   "ord": 12,
+   "topic": "IMU",
+   "enun": "Paciente com glioblastoma apresenta resposta inicial satisfatória ao tratamento com <b>agentes que causam lesões no DNA tumoral</b>. Após alguns meses, ocorre progressão. Estudos moleculares demonstram <b>aumento da expressão de enzimas responsáveis pela correção das lesões</b> induzidas pela terapia.<br><b>O mecanismo mais provável associado à resistência adquirida é:</b>",
+   "com": "O enunciado praticamente nomeia o mecanismo: <b>“enzimas responsáveis pela correção das lesões”</b> são as <b>vias de reparo do DNA</b>. Se o fármaco age danificando o DNA e a célula passa a <b>reparar melhor</b>, o dano é desfeito antes de matar — e o tratamento perde eficácia.<br>No glioblastoma, o exemplo concreto é a enzima <b>MGMT</b>, que remove os grupos alquila que a <b>temozolomida</b> coloca no DNA. Por isso o <b>status de metilação do promotor da MGMT</b> é usado como fator preditivo: tumores com MGMT <b>silenciada por hipermetilação</b> reparam menos e <b>respondem melhor</b> ao tratamento.<br>Erros, todos no sentido oposto:<br>• <b>B</b> — menor heterogeneidade significaria <b>menos</b> variantes resistentes;<br>• <b>C</b> — maior proliferação torna a célula <b>mais</b> sensível à quimioterapia;<br>• <b>D</b> — <b>reduzir</b> proteínas antiapoptóticas facilita a morte celular, ou seja, melhoraria a resposta.",
+   "opts": [
+    "Ativação de vias de reparo do DNA capazes de reverter os danos induzidos pelo tratamento.",
+    "Diminuição da heterogeneidade genética tumoral.",
+    "Aumento da taxa de proliferação celular.",
+    "Redução da expressão de proteínas antiapoptóticas."
+   ],
+   "ans": 0,
+   "official": "A"
+  },
+  {
+   "type": "mc",
+   "id": "T32-13",
+   "prova": "T32",
+   "pos": "13",
+   "ord": 13,
+   "topic": "CAR",
+   "enun": "Um estudo avaliou células tumorais submetidas a drogas que induzem danos ao DNA e alterações no fuso mitótico. Observou-se formação de <b>células multinucleadas</b>, instabilidade cromossômica intensa e morte celular durante ou após a mitose.<br><b>Sobre a catástrofe mitótica, analise os itens:</b><br>I. Ocorre como resposta adaptativa programada, permitindo que células tumorais com dano cromossômico <b>completem a mitose de forma eficiente</b>.<br>II. Tumores com <b>deficiência de TP53</b> podem apresentar <b>maior predisposição</b> à catástrofe mitótica devido à perda do controle do ciclo celular.<br>III. Células com <b>deleção de BCL-2</b> apresentam <b>maior resistência</b> à apoptose e maior sobrevivência após divisões aberrantes.<br>IV. A perda funcional da proteína <b>Rb</b> compromete checkpoints do ciclo, favorecendo progressão mitótica com danos genéticos e aumento do risco de crise mitótica.",
+   "com": "<b>II e IV estão certas</b>, e as duas seguem a mesma lógica: <b>perder um freio do ciclo celular aumenta</b> a chance de catástrofe mitótica.<br>• <b>II</b> — sem <b>TP53</b>, a célula não trava em G1/S nem morre por apoptose; ela <b>chega à mitose danificada</b> e colapsa lá.<br>• <b>IV</b> — sem <b>Rb</b>, o E2F fica livre e a célula progride no ciclo com danos genéticos acumulados.<br><b>I é falsa</b> por inverter a natureza do fenômeno: a catástrofe mitótica é uma forma de <b>MORTE celular</b>, não um processo que permite completar a mitose “de forma eficiente”.<br><b>III é falsa</b> por inverter o papel do BCL-2: ele é <b>ANTIapoptótico</b>, então <b>deletá-lo</b> torna a célula <b>MAIS</b> suscetível à apoptose, não mais resistente. Quem confere resistência é a <b>superexpressão</b> do BCL-2 — como na t(14;18) do linfoma folicular.<br>Guarde a família: <b>pró-apoptóticas</b> = BAX, BAK, BH3-only · <b>antiapoptótica</b> = BCL-2.",
+   "opts": [
+    "III e IV.",
+    "I e II.",
+    "II e IV.",
+    "I e III."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T32-14",
+   "prova": "T32",
+   "pos": "14",
+   "ord": 14,
+   "topic": "CAR",
+   "enun": "Paciente com carcinoma mamário <b>HER2+</b> apresentou <b>perda funcional de PTEN</b> e <b>aumento da expressão de BCL-2</b>. A análise revelou intensa ativação da via <b>PI3K/AKT/mTOR</b> e baixa taxa de apoptose tumoral.<br><b>Sobre os mecanismos envolvidos nesse tumor, assinale a alternativa correta:</b>",
+   "com": "O caso soma <b>três alterações que empurram na mesma direção</b>:<br>• <b>HER2 amplificado</b> — proto-oncogene, receptor de membrana → ativa <b>MAPK</b> e <b>PI3K/AKT</b> → proliferação;<br>• <b>PTEN perdido</b> — o <b>PTEN é supressor tumoral</b> e funciona como o <b>freio da via PI3K/AKT</b> (desfosforila o PIP3). Sem ele, a via fica <b>permanentemente ativa</b> → sinais de sobrevivência;<br>• <b>BCL-2 aumentado</b> — antiapoptótico → bloqueia a via mitocondrial → baixa apoptose.<br>Só a alternativa C descreve corretamente os dois primeiros.<br>As três erradas invertem cada mecanismo: <b>A</b> diz que perder PTEN <b>reduz</b> a via (é o contrário); <b>B</b> diz que HER2 <b>reduz</b> a MAPK; <b>D</b> diz que BCL-2 <b>ativa</b> a apoptose, quando ele a <b>bloqueia</b>.<br>Esse perfil tem consequência prática: a perda de PTEN é um dos mecanismos de <b>resistência ao trastuzumabe</b> (anti-HER2), porque a via segue ativa abaixo do receptor bloqueado.",
+   "opts": [
+    "A perda de PTEN reduz a ativação da via PI3K/AKT, diminuindo proliferação celular.",
+    "A superexpressão de HER2 promove redução da atividade da via MAPK, diminuindo estímulos proliferativos.",
+    "A amplificação de HER2 estimula vias proliferativas celulares, enquanto a perda de PTEN intensifica sinais de sobrevivência tumoral.",
+    "A superexpressão de BCL-2 favorece ativação da apoptose mitocondrial e aumenta a sensibilidade das células neoplásicas."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T32-15",
+   "prova": "T32",
+   "pos": "15",
+   "ord": 15,
+   "topic": "MET",
+   "enun": "Homem de 62 anos, previamente tratado por adenocarcinoma colorretal, apresenta múltiplas <b>lesões hepáticas</b> compatíveis com metástases. <b>Analise as afirmativas:</b><br>I. As células tumorais podem secretar enzimas proteolíticas (<b>TIMPs</b>) que degradam a matriz extracelular e, após sobreviverem na circulação, interagem com moléculas de adesão no endotélio hepático.<br>II. A alta taxa proliferativa contribui para a expansão da metástase, mas o sucesso da colonização depende também da interação com o <b>microambiente hepático</b>.<br>III. A vascularização abundante do fígado aumenta a probabilidade de as células alcançarem esse órgão, porém a formação de metástases requer <b>adaptação ao estroma local</b>.",
+   "com": "<b>II e III estão certas</b>, e juntas expressam a ideia central da metástase moderna: <b>chegar ao órgão não basta</b> — é preciso <b>adaptar-se ao microambiente</b> local. É a hipótese de <b>“semente e solo”</b>.<br><b>I é falsa</b> por uma troca de sigla: quem <b>degrada</b> a matriz são as <b>MMPs</b>; os <b>TIMPs</b> são exatamente o contrário — os <b>INIBIDORES teciduais de metaloproteinases</b>. Todo o resto da afirmativa está correto, e é isso que a torna perigosa: você precisa notar <b>uma sigla</b> no meio de uma frase verdadeira.<br>Sobre o fígado: ele é sítio preferencial do colorretal porque recebe a <b>drenagem PORTAL</b> de todo o trato gastrointestinal — as células tumorais chegam lá antes de qualquer outro órgão.<br>Em questões com siglas parecidas (MMP × TIMP, PD-1 × PD-L1, BAX × BCL-2), leia a sigla duas vezes antes de aceitar a frase.",
+   "opts": [
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "I, II e III.",
+    "II e III, apenas."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T32-16",
+   "prova": "T32",
+   "pos": "16",
+   "ord": 16,
+   "topic": "IMU",
+   "enun": "Uma biópsia de carcinoma pulmonar revelou <b>intensa expressão de PD-L1</b> pelas células tumorais.<br><b>A principal consequência imunológica desse mecanismo é:</b>",
+   "com": "O <b>PD-L1</b> do tumor liga-se ao <b>PD-1</b> do linfócito T e transmite um <b>sinal INIBITÓRIO</b>, levando à <b>anergia (exaustão)</b>. O linfócito permanece <b>vivo, porém funcionalmente desligado</b>, e perde a capacidade citotóxica.<br>Note que a questão pede a consequência <b>PRINCIPAL</b>, e o alvo direto do eixo PD-1/PD-L1 é o <b>linfócito T</b>. As demais alternativas citam mecanismos de evasão que <b>existem</b>, mas que não são efeito direto do PD-L1: a inibição de <b>NK</b> (A) depende de outras vias, a <b>apresentação antigênica</b> (B) seria prejudicada por perda de MHC-I, e os <b>macrófagos M2</b> (C) atuam por conta própria com IL-10 e TGF-β.<br>A consequência terapêutica é o que dá importância a esse achado: tumores com <b>alta expressão de PD-L1</b> tendem a <b>responder melhor</b> ao <b>anti-PD-1/anti-PD-L1</b> — por isso o PD-L1 é usado como <b>biomarcador preditivo</b> no câncer de pulmão.",
+   "opts": [
+    "Diminuição da resposta imune mediada por células NK contra o tumor.",
+    "Diminuição da apresentação antigênica pelas células dendríticas tumorais.",
+    "Intensificação da produção de citocinas anti-inflamatórias pelos macrófagos M2.",
+    "Redução da atividade citotóxica dos linfócitos T por sinalização inibitória."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T32-17",
+   "prova": "T32",
+   "pos": "17",
+   "ord": 17,
+   "topic": "MIC",
+   "enun": "Durante a avaliação histopatológica de uma <b>lesão ulcerada da mucosa oral</b>, observa-se infiltrado de células no tecido conjuntivo subjacente. As imagens A, B e C ilustram diferentes campos.<br><b>Considerando exclusivamente os aspectos morfológicos, assinale a alternativa que melhor interpreta os achados.</b>",
+   "com": "O diagnóstico é <b>carcinoma escamoso (espinocelular) da mucosa oral</b>, e dois achados o definem:<br>• <b>Pontes intercelulares</b> — os desmossomos visíveis entre as células, marca do epitélio escamoso;<br>• <b>Queratinização concêntrica</b> — as pérolas córneas, que indicam <b>diferenciação preservada</b>.<br>Some a <b>invasão</b> em ninhos para confirmar malignidade.<br>Por que as outras caem:<br>• <b>A</b> — descreveria um carcinoma <b>pouco diferenciado</b>, pela <b>ausência de queratinização</b>; mas as pérolas estão presentes;<br>• <b>C</b> — é <b>autocontraditória</b>: diz células <b>basaloides em paliçada</b> (que seriam de carcinoma <b>basocelular</b>) e ao mesmo tempo “derivada de células escamosas com diferenciação queratinizante”. Além disso, o basocelular praticamente não ocorre em mucosa oral;<br>• <b>D</b> — descreve neoplasia <b>fusocelular</b> (mesenquimal), sem coesão.<br>O carcinoma escamoso é a neoplasia maligna mais comum da cavidade oral, ligada a <b>tabaco e álcool</b>, que agem de forma <b>sinérgica</b>.",
+   "opts": [
+    "Cordões infiltrativos de células epiteliais com elevado pleomorfismo nuclear, numerosas mitoses atípicas, necrose central extensa e <b>ausência de diferenciação queratinizante</b>.",
+    "Presença de <b>ninhos invasivos de células escamosas com pontes intercelulares e queratinização concêntrica</b>, indicando neoplasia maligna com manutenção parcial da diferenciação epitelial.",
+    "Presença de ninhos invasivos de células <b>basaloides</b> com paliçada periférica e retração estromal, indicando neoplasia maligna derivada de células escamosas com diferenciação queratinizante.",
+    "Agrupamentos de células fusiformes com acentuado pleomorfismo, perda completa da coesão celular, multinucleação frequente e padrão infiltrativo difuso."
+   ],
+   "ans": 1,
+   "official": "B",
+   "img": [
+    "img/t32-q17.jpg"
+   ]
+  },
+  {
+   "type": "mc",
+   "id": "T32-18",
+   "prova": "T32",
+   "pos": "18",
+   "ord": 18,
+   "topic": "MIC",
+   "enun": "Paciente feminina, 24 anos, com <b>tumoração na região occipital</b>, indolor, sem sinais inflamatórios, de aumento progressivo há seis meses, associada à cefaleia leve. Antecedente de trauma cranioencefálico leve há 8 meses. A biópsia com imuno-histoquímica definiu o diagnóstico de <b>linfoma</b>.<br><b>Quais achados histopatológicos espera-se encontrar?</b>",
+   "com": "O linfoma é uma neoplasia <b>HEMATOPOÉTICA</b>, e a marca morfológica do grupo é a formação de <b>LENÇÓIS</b>: as células do sangue <b>não aderem umas às outras</b> — não têm junções — então não formam blocos, ductos nem feixes, espalhando-se difusamente.<br>Acrescente <b>elevado índice mitótico</b> e <b>anisocariose</b>, compatíveis com linfoma agressivo em paciente jovem.<br>Cada distrator é outra família:<br>• <b>Fibro-histiocítico</b> → mesenquimal;<br>• <b>Blocos com desmoplasia</b> → epitelial;<br>• <b>Pequenas, redondas e azuis em paliçada</b> → blastematosa ou basocelular.<br>Um detalhe clínico do caso: o <b>trauma prévio</b> é uma coincidência temporal, não a causa. Massa de <b>crescimento progressivo por seis meses</b>, indolor e sem sinais inflamatórios, não é hematoma pós-traumático — e o enunciado traz o antecedente justamente como distrator clínico.",
+   "opts": [
+    "Células dispostas em aspecto arquitetural fibro-histiocítico.",
+    "Células em blocos em arranjo perivascular e apresentando desmoplasia.",
+    "Presença de células pequenas redondas e azuis periféricas em paliçada.",
+    "Células formando <b>lençóis</b> com elevado índice mitótico e anisocariose."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T32-19",
+   "prova": "T32",
+   "pos": "19",
+   "ord": 19,
+   "topic": "IMU",
+   "enun": "Três linhagens tumorais desenvolveram mecanismos distintos de escape imunológico:<br><b>Tumor A:</b> perda de MHC-I e expressão de moléculas <b>MHC-like</b> capazes de inibir células NK.<br><b>Tumor B:</b> perda de <b>B7 (CD80/CD86)</b>, aumento de <b>PD-L1</b> e secreção de <b>TGF-β</b>.<br><b>Tumor C:</b> secreção moderada de IL-10 com recrutamento discreto de Treg.<br><b>Considerando a capacidade de comprometer SIMULTANEAMENTE diferentes etapas da resposta imune, qual tumor apresenta o mecanismo de evasão mais abrangente?</b>",
+   "com": "A palavra que decide é <b>SIMULTANEAMENTE</b>: a questão pede quem ataca <b>mais etapas ao mesmo tempo</b>.<br>O <b>Tumor B</b> compromete <b>três</b> momentos distintos:<br>• <b>Perda de B7</b> → bloqueia o <b>sinal 2 (coestimulação)</b> → o linfócito T nem chega a ser ativado;<br>• <b>↑ PD-L1</b> → <b>inibe</b> o linfócito T que já foi ativado;<br>• <b>TGF-β</b> → cria um <b>microambiente imunossupressor</b> que afeta T, NK e favorece Treg.<br>Ou seja: impede a ativação, desliga o que foi ativado e envenena o ambiente.<br>Comparando: o <b>Tumor A</b> age em <b>duas</b> frentes (CD8 e NK), e com elegância — ao perder MHC-I ele escaparia do CD8 mas ficaria vulnerável à NK, problema que resolve com as moléculas <b>MHC-like</b>. Ainda assim, é um mecanismo <b>mais restrito</b>. O <b>Tumor C</b> é o mais fraco, com apenas um eixo e em intensidade moderada — e a alternativa B exagera ao dizer que a IL-10 bloqueia <b>“completamente”</b> a resposta.<br>A alternativa C erra ao igualar os três, ignorando o número de etapas comprometidas.",
+   "opts": [
+    "Tumor B, pois compromete ativação de linfócitos T, promove sinais inibitórios e induz imunossupressão no microambiente.",
+    "Tumor C, pois a produção de IL-10 bloqueia completamente a resposta imune antitumoral.",
+    "Todos apresentam potencial semelhante de escape, atuando sobre diferentes etapas da resposta imune.",
+    "Tumor A, pois reduz a ativação de linfócitos T CD8+ e evita a ativação de células NK."
+   ],
+   "ans": 0,
+   "official": "A"
+  },
+  {
+   "type": "mc",
+   "id": "T32-20",
+   "prova": "T32",
+   "pos": "20",
+   "ord": 20,
+   "topic": "IMU",
+   "enun": "Mulher de 48 anos com adenocarcinoma de cólon iniciou protocolo quimioterápico que inclui um fármaco capaz de <b>interromper a síntese de nucleotídeos</b> necessários à replicação do DNA. Observou-se redução da fração proliferativa tumoral.<br><b>Esse tratamento atua predominantemente:</b>",
+   "com": "Basta ligar <b>função</b> a <b>fase</b>: a <b>síntese de DNA</b> ocorre na <b>fase S</b> (de <i>síntese</i>). Um fármaco que impede a produção de <b>nucleotídeos</b> — os tijolos do DNA — trava a célula exatamente ali.<br>São os <b>ANTIMETABÓLITOS</b>, ciclo-específicos de fase S: <b>5-fluorouracil</b> (base do tratamento do câncer colorretal), <b>metotrexato</b>, <b>citarabina</b>, <b>capecitabina</b>.<br>As outras fases e suas drogas:<br>• <b>G1</b> — crescimento e síntese proteica, preparo para a replicação;<br>• <b>G2</b> — checagem antes da mitose;<br>• <b>M</b> — mitose, onde agem os <b>antimitóticos</b> (vincristina, paclitaxel), que desorganizam o <b>fuso</b>.<br>Mapa rápido do ciclo: <b>G1</b> cresce · <b>S</b> duplica o DNA · <b>G2</b> confere · <b>M</b> divide · <b>G0</b> repousa (e resiste à quimioterapia).",
+   "opts": [
+    "Na fase G2 do ciclo celular, impedindo a condensação cromossômica.",
+    "Na fase G1 do ciclo celular, impedindo a síntese proteica necessária para o crescimento celular.",
+    "Na <b>fase S</b> do ciclo celular, bloqueando a replicação do DNA em células em proliferação.",
+    "Na fase M do ciclo celular, promovendo desorganização do fuso mitótico."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T32-21",
+   "prova": "T32",
+   "pos": "21",
+   "ord": 21,
+   "topic": "MET",
+   "enun": "Mulher de 58 anos com dor abdominal difusa, distensão e plenitude. A TC evidencia <b>ascite volumosa</b> e <b>múltiplas formações nodulares SUPERFICIAIS</b> distribuídas ao longo das <b>superfícies serosas</b> abdominais, incluindo omento e serosas intestinais, <b>sem infiltração profunda das alças</b>. A biópsia revela carcinoma de alto grau.<br><b>Qual via de disseminação tumoral explica melhor o padrão observado?</b>",
+   "com": "Três detalhes do enunciado apontam para a <b>via TRANSCELÔMICA</b> (por cavidades):<br>• Nódulos <b>SUPERFICIAIS</b>, e não intraparenquimatosos;<br>• Distribuídos pelas <b>superfícies serosas</b> — omento e serosa intestinal;<br>• <b>Sem infiltração profunda</b> das alças.<br>O mecanismo: a célula tumoral se desprende, cai <b>livre na cavidade peritoneal</b> e se <b>implanta</b> sobre as serosas, como sementes espalhadas. Daí a <b>ascite</b> (irritação peritoneal) e o acometimento do <b>omento</b>, que funciona como “filtro” da cavidade — a chamada <b>omental cake</b>.<br>É o padrão clássico do <b>carcinoma de ovário</b> e também do <b>gástrico</b> (tumor de Krukenberg, quando implanta no ovário).<br>Por que não as outras: a <b>hematogênica</b> daria nódulos <b>dentro</b> do parênquima de fígado e pulmão; a <b>linfática</b> daria linfonodomegalias; a <b>extensão direta</b> exigiria <b>infiltração contínua</b> dos tecidos vizinhos, que o enunciado nega.<br>As cinco vias: <b>linfática · hematogênica · transcelômica · perineural · contiguidade</b>.",
+   "opts": [
+    "Disseminação linfática, com progressão por vasos linfáticos e colonização de linfonodos regionais.",
+    "Disseminação hematogênica, com formação de metástases em órgãos parenquimatosos.",
+    "Disseminação por extensão direta através de estruturas adjacentes, com infiltração contínua de tecidos vizinhos.",
+    "Disseminação por <b>implantação de células neoplásicas em superfícies serosas</b> após seu desprendimento para o interior de uma cavidade corporal."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T32-22",
+   "prova": "T32",
+   "pos": "22",
+   "ord": 22,
+   "topic": "MET",
+   "enun": "Um carcinoma ductal invasivo apresentou intensa infiltração local, perda parcial da arquitetura epitelial e <b>diminuição da expressão de E-caderina</b>. Além disso, as <b>células apresentadoras de antígeno (APCs)</b> do microambiente demonstraram <b>aumento de PD-L1</b> e <b>secreção de IL-10</b>. <b>Analise os itens:</b><br>I. A redução da E-caderina favorece a dissociação das células tumorais e aumenta o potencial invasivo.<br>II. APCs podem participar da modulação da resposta imune tumoral por apresentação antigênica e expressão de moléculas reguladoras.<br>III. A perda de E-caderina está frequentemente associada à transição epitélio-mesênquima e ao aumento da capacidade metastática.<br>IV. A expressão de PD-L1 por APCs do microambiente pode reduzir a atividade de linfócitos T efetores.",
+   "com": "<b>Todos os quatro itens estão corretos</b>, e juntos mostram como <b>invasão e evasão imune caminham lado a lado</b>:<br>• <b>I e III</b> — a <b>E-caderina</b> é a molécula que mantém a coesão entre células epiteliais. Sua redução <b>solta</b> a célula, é o gatilho da <b>TEM</b> e aumenta o potencial metastático;<br>• <b>II</b> — as <b>APCs</b> não apenas apresentam antígenos: elas <b>modulam</b> a resposta, podendo ativá-la ou suprimi-la conforme as moléculas que expressam;<br>• <b>IV</b> — o detalhe mais fino da questão: o <b>PD-L1 não é expresso só pelo tumor</b>. As <b>APCs do microambiente</b> também o expressam, e o efeito é o mesmo — inibir o linfócito T efetor.<br>Esse ponto tem relevância prática: a resposta ao <b>anti-PD-1</b> depende do PD-L1 em <b>células imunes do estroma</b>, não apenas nas células tumorais — por isso alguns testes de PD-L1 avaliam o <b>escore combinado</b> (tumor + células imunes).",
+   "opts": [
+    "I, II e III.",
+    "I e II.",
+    "III e IV.",
+    "I, II, III e IV."
+   ],
+   "ans": 3,
+   "official": "D"
+  },
+  {
+   "type": "mc",
+   "id": "T32-23",
+   "prova": "T32",
+   "pos": "23",
+   "ord": 23,
+   "topic": "MIC",
+   "enun": "Homem de 67 anos, tabagista pesado, com massa espiculada no lobo superior direito e linfonodomegalia hilar. A biópsia mostra proliferação de células epiteliais atípicas organizadas em <b>túbulos irregulares com lúmens distorcidos</b>, revestidos por <b>células colunares com mucina intracitoplasmática</b>, com perda de polaridade e <b>estroma desmoplásico</b>. A biópsia do linfonodo evidencia substituição parcial da arquitetura nodal por grupos de células epiteliais atípicas.<br><b>Marque a alternativa com a nomenclatura correta para a neoplasia descrita.</b>",
+   "com": "Três achados definem <b>diferenciação GLANDULAR</b>: <b>túbulos</b>, <b>células colunares</b> e <b>mucina intracitoplasmática</b>. Some a <b>invasão</b>, a <b>perda de polaridade</b>, a <b>desmoplasia</b> e a <b>metástase linfonodal</b>, e o diagnóstico é <b>ADENOCARCINOMA</b>.<br>Por que não as outras:<br>• <b>B</b> — o <b>carcinoma escamoso</b> teria <b>queratinização e pontes intercelulares</b>, nunca mucina ou túbulos. É o principal diferencial no pulmão;<br>• <b>C</b> — <b>adenoma</b> seria <b>benigno</b>, incompatível com invasão e metástase;<br>• <b>D</b> — <b>carcinossarcoma</b> exigiria componente <b>mesenquimal</b> maligno associado.<br>Vale notar que o <b>tabagismo</b> no enunciado é um distrator parcial: ele se associa fortemente ao escamoso, mas o <b>adenocarcinoma</b> é hoje o subtipo <b>mais comum</b> de câncer de pulmão, inclusive entre fumantes. E a localização <b>periférica</b> (lobo superior, massa espiculada) combina mais com adenocarcinoma do que com o escamoso, tipicamente <b>central</b>.",
+   "opts": [
+    "Adenocarcinoma pulmonar.",
+    "Carcinoma de células escamosas (CCE) do pulmão.",
+    "Adenoma bronquiolar.",
+    "Carcinossarcoma pulmonar."
+   ],
+   "ans": 0,
+   "official": "A"
+  },
+  {
+   "type": "mc",
+   "id": "T32-24",
+   "prova": "T32",
+   "pos": "24",
+   "ord": 24,
+   "topic": "CAR",
+   "enun": "Paciente de 37 anos com fadiga, <b>esplenomegalia</b> e <b>leucocitose persistente</b>. O mielograma demonstra proliferação acentuada de <b>granulócitos em diferentes estágios de maturação</b>. A citogenética identificou o <b>cromossomo Philadelphia</b>, resultante de translocação associada à formação de uma <b>proteína tirosina-quinase constitutivamente ativa</b>.<br><b>Assinale a alternativa que melhor explica a transformação neoplásica:</b>",
+   "com": "O <b>cromossomo Philadelphia</b> é a <b>t(9;22)</b>, que funde o gene <b>BCR</b> (cromossomo 22) ao <b>ABL</b> (cromossomo 9), gerando a proteína quimérica <b>BCR-ABL</b> — uma <b>tirosina-quinase constitutivamente ativa</b>, que sinaliza proliferação sem parar. É a <b>leucemia mieloide crônica</b>, e a clínica do caso é típica: esplenomegalia, leucocitose e granulócitos em <b>todos os estágios de maturação</b>.<br>Este é o exemplo-padrão do <b>GENE DE FUSÃO</b> — o outro tipo de translocação oncogênica, diferente da <b>troca de promotor</b> (t(8;14) do MYC no Burkitt, t(14;18) do BCL-2 no folicular), em que a proteína continua normal e apenas é superexpressa.<br>Erros: <b>A</b> envolve o gene errado (TP53 em vez de BCR) e se contradiz ao dizer “ativação persistente da <b>apoptose</b>”; <b>B</b> descreve o <b>linfoma folicular</b>; <b>D</b> descreve o mecanismo do <b>retinoblastoma</b>.<br>A importância histórica do BCR-ABL: foi o primeiro alvo de uma <b>terapia-alvo</b> de sucesso, o <b>imatinibe</b>, que transformou a LMC de doença fatal em condição crônica controlável.",
+   "opts": [
+    "Formação de proteína quimérica envolvendo TP53 e ABL, levando à ativação persistente da apoptose e instabilidade genômica.",
+    "Translocação t(14;18) associada à superexpressão de BCL-2 e aumento da sobrevivência celular.",
+    "Formação da proteína <b>BCR-ABL</b> pela translocação <b>t(9;22)</b>, promovendo ativação constitutiva de tirosina-quinase e proliferação contínua.",
+    "Perda funcional da proteína Rb por rearranjo cromossômico, favorecendo liberação de E2F e progressão desregulada do ciclo celular."
+   ],
+   "ans": 2,
+   "official": "C"
+  },
+  {
+   "type": "mc",
+   "id": "T32-25",
+   "prova": "T32",
+   "pos": "25",
+   "ord": 25,
+   "topic": "MIC",
+   "enun": "Paciente NFRL, 34 anos, com <b>aumento de volume em borda lateral de língua</b>, com história de <b>trauma recorrente (mordedura)</b>. Ao exame: lesão nodular solitária de ~1 cm, de <b>implantação pediculada</b>, coloração semelhante à mucosa, <b>superfície rugosa</b>, contorno regular, limites definidos, consistência fibrosa, com evolução de 1 ano. As imagens do histopatológico estão apresentadas abaixo.<br><b>Qual o diagnóstico mais provável e qual alteração molecular está mais frequentemente envolvida em sua gênese?</b>",
+   "com": "A clínica é de lesão <b>BENIGNA</b>: nódulo <b>solitário, pequeno, pediculado, de limites definidos e contorno regular</b>, com cor semelhante à mucosa e crescimento lento ao longo de um ano. Nada de ulceração, endurecimento ou infiltração.<br>A <b>superfície rugosa</b> e a implantação <b>pediculada</b> apontam o <b>papiloma escamoso</b> — neoplasia <b>epitelial benigna</b> do epitélio de revestimento, com projeções digitiformes sustentadas por eixo fibrovascular.<br>A alteração molecular associada é a <b>inativação funcional da p53</b> pela oncoproteína <b>E6 do HPV</b>, que tem tropismo pelo epitélio escamoso de pele e mucosas. Note que <b>inativação funcional</b> é diferente de <b>mutação</b>: o gene permanece intacto, mas a proteína é <b>degradada</b> pela via ubiquitina-proteassoma.<br>Por que as outras: <b>C</b> afirma malignidade, incompatível com o quadro; <b>A</b> e <b>D</b> propõem lesões não neoplásicas (metaplasia, hiperplasia) e mecanismos que não se aplicam.<br>Repare no distrator clínico: o <b>trauma de mordedura</b> sugeriria fibroma traumático — mas a questão pede o diagnóstico sustentado pela <b>histologia</b>.",
+   "opts": [
+    "Metaplasia oral com displasia; alteração no gene do RB.",
+    "Neoplasia epitelial benigna; inativação funcional da proteína TP53.",
+    "Neoplasia epitelial maligna; mutação de ganho de função em proto-oncogene.",
+    "Hiperplasia com hiperqueratose; ativação do complexo ciclina/CDK."
+   ],
+   "ans": 1,
+   "official": "B",
+   "img": [
+    "img/t32-q25.jpg"
+   ]
+  },
+  {
+   "type": "mc",
+   "id": "T32-26",
+   "prova": "T32",
+   "pos": "26",
+   "ord": 26,
+   "topic": "CAR",
+   "enun": "Homem de 61 anos com perda ponderal, tosse e massa pulmonar de crescimento rápido. A biópsia revelou <b>carcinoma pouco diferenciado</b> com elevada atividade mitótica. A análise molecular demonstrou <b>mutação em KRAS</b>, <b>inativação de TP53</b> e <b>elevado índice de Ki67</b>. <b>Analise os itens:</b><br>I. A mutação em KRAS pode promover ativação constitutiva de vias proliferativas como MAPK e PI3K/AKT/mTOR.<br>II. A inativação de TP53 favorece perda de checkpoints celulares e redução da apoptose em células com dano ao DNA.<br>III. O Ki67 elevado sugere <b>baixa</b> atividade proliferativa e comportamento biológico <b>menos agressivo</b>.",
+   "com": "<b>I e II estão certas</b> e descrevem as duas frentes clássicas da oncogênese:<br>• <b>I</b> — o <b>KRAS</b> é uma proteína G que alterna entre ativa (GTP) e inativa (GDP). A mutação a trava na forma <b>ativa</b>, com sinalização contínua por <b>MAPK</b> e <b>PI3K/AKT/mTOR</b>, mesmo sem fator de crescimento. É o <b>acelerador preso</b>;<br>• <b>II</b> — a <b>p53</b> é o <b>freio</b>: sem ela, perdem-se os checkpoints, o reparo e a apoptose, e a célula danificada segue se dividindo.<br><b>III é falsa</b> por contradizer o próprio marcador: o <b>Ki67</b> é uma proteína expressa em <b>todas as fases ativas do ciclo</b>, exceto G0 — é, portanto, <b>marcador de PROLIFERAÇÃO</b>. <b>Ki67 ELEVADO</b> significa alta fração proliferativa e comportamento <b>MAIS</b> agressivo, coerente com o “crescimento rápido” e a “elevada atividade mitótica” do caso.<br>O Ki67 é usado na prática para graduar tumores de mama, neuroendócrinos e linfomas.",
+   "opts": [
+    "I e II apenas.",
+    "I, II e III.",
+    "II e III apenas.",
+    "I apenas."
+   ],
+   "ans": 0,
+   "official": "A"
+  },
+  {
+   "type": "mc",
+   "id": "T32-27",
+   "prova": "T32",
+   "pos": "27",
+   "ord": 27,
+   "topic": "CON",
+   "enun": "Homem de 70 anos com aumento progressivo de volume na região <b>parotídea</b> direita há 10 meses. Nódulo <b>indolor, de crescimento lento, firme, MÓVEL, bem delimitado</b>, de ~4 cm, <b>sem comprometimento do nervo facial</b>. A imagem evidencia lesão <b>parcialmente encapsulada</b>. A biópsia revela proliferação <b>epitelial e mioepitelial</b> associada a <b>estroma mixoide semelhante a cartilagem</b>, formando estruturas ductais e cordonais, <b>sem atipias, sem mitoses e sem invasão capsular</b>.<br><b>Qual é a denominação correta dessa neoplasia?</b>",
+   "com": "O <b>adenoma pleomórfico</b> é o tumor mais comum das glândulas salivares, e o caso traz sua descrição completa.<br>O nome é a chave e costuma confundir: <b>“pleomórfico” aqui NÃO significa atipia celular</b>. Refere-se à <b>diversidade de componentes</b> do tumor — epitelial, mioepitelial e estroma mixoide/condroide. Por isso é também chamado de <b>tumor misto benigno</b>.<br>Todos os sinais apontam benignidade: <b>móvel</b>, <b>bem delimitado</b>, <b>parcialmente encapsulado</b>, <b>crescimento lento</b>, <b>nervo facial preservado</b>, e na histologia <b>sem atipias, sem mitoses e sem invasão capsular</b>.<br>Por que não as outras: <b>teratoma</b> exigiria tecidos dos <b>três folhetos</b> e origem germinativa; <b>tumor mioepitelial maligno</b> contradiz a ausência de atipias e invasão; <b>blastematosa</b> teria células pequenas, redondas e azuis, e é tumor da infância.<br>Detalhe clínico relevante: apesar de benigno, o adenoma pleomórfico tem <b>alta taxa de recidiva</b> se a ressecção for incompleta, porque emite projeções através da pseudocápsula — e pode, raramente, sofrer transformação maligna (carcinoma ex-adenoma pleomórfico).",
+   "opts": [
+    "Teratoma com indício de malignidade.",
+    "Adenoma pleomórfico.",
+    "Tumor mioepitelial maligno.",
+    "Lesão blastematosa."
+   ],
+   "ans": 1,
+   "official": "B"
   }
  ],
  "conteudo": {
@@ -1990,7 +2959,8 @@ window.CADERNO = {
       "T28-1",
       "T28-5",
       "T27-21",
-      "T30-24"
+      "T30-24",
+      "T31-19"
      ]
     },
     {
@@ -2008,7 +2978,9 @@ window.CADERNO = {
      "ids": [
       "T29-7",
       "T28-6",
-      "T30-24"
+      "T30-24",
+      "T31-11",
+      "T32-27"
      ]
     },
     {
@@ -2096,7 +3068,12 @@ window.CADERNO = {
       "T29-20",
       "T30-2",
       "T30-11",
-      "T30-16"
+      "T30-16",
+      "T31-16",
+      "T31-24",
+      "T31-25",
+      "T32-3",
+      "T32-18"
      ]
     },
     {
@@ -2111,7 +3088,10 @@ window.CADERNO = {
       "T29-9",
       "T29-23",
       "T29-25",
-      "T30-8"
+      "T30-8",
+      "T31-4",
+      "T32-17",
+      "T32-25"
      ]
     },
     {
@@ -2133,7 +3113,8 @@ window.CADERNO = {
       "T27-19",
       "T28-14",
       "T29-8",
-      "T29-24"
+      "T29-24",
+      "T32-1"
      ]
     },
     {
@@ -2144,7 +3125,12 @@ window.CADERNO = {
       "T27-1",
       "T27-24",
       "T29-15",
-      "T30-17"
+      "T30-17",
+      "T31-5",
+      "T31-9",
+      "T31-13",
+      "T31-18",
+      "T32-2"
      ]
     },
     {
@@ -2154,7 +3140,8 @@ window.CADERNO = {
      "ids": [
       "T27-18",
       "T28-20",
-      "T30-5"
+      "T30-5",
+      "T31-12"
      ]
     },
     {
@@ -2164,7 +3151,11 @@ window.CADERNO = {
      "ids": [
       "T27-17",
       "T30-1",
-      "T30-19"
+      "T30-19",
+      "T31-1",
+      "T31-21",
+      "T32-7",
+      "T32-23"
      ]
     }
    ],
@@ -2245,7 +3236,15 @@ window.CADERNO = {
       "T28-22",
       "T29-16",
       "T30-4",
-      "T30-12"
+      "T30-12",
+      "T31-2",
+      "T31-6",
+      "T31-8",
+      "T31-10",
+      "T32-10",
+      "T32-13",
+      "T32-14",
+      "T32-26"
      ]
     },
     {
@@ -2285,7 +3284,9 @@ window.CADERNO = {
      "dica": "Burkitt é troca de promotor (MYC superexpresso); LMC é gene de fusão (BCR-ABL).",
      "ids": [
       "T29-21",
-      "T30-18"
+      "T30-18",
+      "T31-17",
+      "T32-24"
      ]
     },
     {
@@ -2302,7 +3303,8 @@ window.CADERNO = {
      "secao": 7,
      "dica": "Metilação silencia. MicroRNA é não codante e bloqueia a tradução.",
      "ids": [
-      "T30-22"
+      "T30-22",
+      "T32-11"
      ]
     }
    ],
@@ -2385,7 +3387,9 @@ window.CADERNO = {
       "T27-4",
       "T28-18",
       "T28-24",
-      "T30-15"
+      "T30-15",
+      "T32-6",
+      "T32-22"
      ]
     },
     {
@@ -2395,7 +3399,9 @@ window.CADERNO = {
      "ids": [
       "T29-3",
       "T29-4",
-      "T30-15"
+      "T30-15",
+      "T31-23",
+      "T32-15"
      ]
     },
     {
@@ -2421,7 +3427,9 @@ window.CADERNO = {
      "dica": "Linfática e hematogênica coexistem. Metástase macroscópica = nódulos múltiplos, bem delimitados, de tamanhos diversos.",
      "ids": [
       "T27-23",
-      "T30-25"
+      "T30-25",
+      "T32-4",
+      "T32-21"
      ]
     },
     {
@@ -2505,7 +3513,8 @@ window.CADERNO = {
      "ids": [
       "T27-8",
       "T28-23",
-      "T29-2"
+      "T29-2",
+      "T32-8"
      ]
     },
     {
@@ -2517,7 +3526,8 @@ window.CADERNO = {
       "T28-13",
       "T28-16",
       "T30-13",
-      "T30-23"
+      "T30-23",
+      "T32-19"
      ]
     },
     {
@@ -2528,7 +3538,9 @@ window.CADERNO = {
       "T28-4",
       "T29-13",
       "T30-9",
-      "T30-14"
+      "T30-14",
+      "T31-7",
+      "T32-16"
      ]
     },
     {
@@ -2536,7 +3548,8 @@ window.CADERNO = {
      "secao": 3,
      "dica": "Eliminação, equilíbrio e evasão. “Escape tumoral” é só a terceira fase, não o processo inteiro.",
      "ids": [
-      "T29-14"
+      "T29-14",
+      "T31-3"
      ]
     },
     {
@@ -2545,16 +3558,24 @@ window.CADERNO = {
      "dica": "Glicólise mesmo com oxigênio → lactato → acidose → inibe linfócitos T e NK. LDH alta é o reflexo laboratorial.",
      "ids": [
       "T29-19",
-      "T30-7"
+      "T30-7",
+      "T31-14"
      ]
     },
     {
-     "tema": "Quimioterapia: finalidades e mecanismo",
+     "tema": "Quimioterapia, classes e resistência",
      "secao": 6,
-     "dica": "NEOadjuvante vem ANTES; adjuvante vem depois. A quimioterapia clássica não é seletiva.",
+     "dica": "NEOadjuvante vem ANTES; adjuvante vem depois. Antimetabólito trava a fase S; alquilante age em qualquer fase. Resistência = efluxo + reparo aumentado.",
      "ids": [
       "T30-3",
-      "T30-21"
+      "T30-21",
+      "T31-15",
+      "T31-20",
+      "T31-22",
+      "T32-5",
+      "T32-9",
+      "T32-12",
+      "T32-20"
      ]
     }
    ],
@@ -2642,7 +3663,9 @@ window.CADERNO = {
    "ids": [
     "T27-11",
     "T28-10",
-    "T29-25"
+    "T29-25",
+    "T31-4",
+    "T32-17"
    ],
    "nota": "A pérola córnea diz três coisas de uma vez: epitelial de revestimento, escamoso e BEM diferenciado."
   },
@@ -2692,7 +3715,8 @@ window.CADERNO = {
     }
    ],
    "ids": [
-    "T28-25"
+    "T28-25",
+    "T32-25"
    ],
    "nota": "Papiloma e carcinoma escamoso são os dois lados do mesmo tecido. O que decide é a invasão."
   },
@@ -2776,7 +3800,8 @@ window.CADERNO = {
    ],
    "ids": [
     "T30-19",
-    "T28-7"
+    "T28-7",
+    "T32-23"
    ],
    "nota": "Glandular se reconhece por ductos, túbulos, ácinos e mucina — não por blocos."
   },
@@ -2851,7 +3876,8 @@ window.CADERNO = {
     }
    ],
    "ids": [
-    "T27-14"
+    "T27-14",
+    "T32-1"
    ],
    "nota": "Compare os arranjos mesenquimais: espinha de peixe (fibrossarcoma) · entrecruzantes (leiomiossarcoma) · estoriforme (dermatofibrossarcoma)."
   },
@@ -2880,7 +3906,8 @@ window.CADERNO = {
    "ids": [
     "T27-18",
     "T28-20",
-    "T30-6"
+    "T30-6",
+    "T31-12"
    ],
    "nota": "O critério é que a CÉLULA TUMORAL produza a matriz. Osteoma é benigno; o maligno é o osteossarcoma."
   },
@@ -2961,7 +3988,8 @@ window.CADERNO = {
    ],
    "ids": [
     "T30-20",
-    "T27-10"
+    "T27-10",
+    "T32-4"
    ],
    "nota": "É o princípio que permite rastrear o sítio primário de um tumor pela histologia da metástase."
   },
@@ -2987,7 +4015,9 @@ window.CADERNO = {
     "T27-3",
     "T28-15",
     "T29-20",
-    "T30-16"
+    "T30-16",
+    "T31-9",
+    "T31-18"
    ],
    "nota": "O “sal com pimenta” praticamente não aparece em outro tipo — é o achado mais rentável da matéria."
   },
@@ -3173,6 +4203,115 @@ window.CADERNO = {
     "T30-3"
    ],
    "nota": "Mnemônico: NEO = NOVO = vem antes · ADjuvante = ADiciona depois."
+  },
+  {
+   "img": "img/t32-q01.jpg",
+   "titulo": "Leiomioma — benigno de músculo liso",
+   "topic": "MIC",
+   "itens": [
+    {
+     "n": "Arranjo",
+     "t": "<b>Feixes entrecruzados</b> de células fusiformes, núcleos alongados"
+    },
+    {
+     "n": "Cromatina",
+     "t": "<b>Fina</b>, sem hipercromasia"
+    },
+    {
+     "n": "Critério de benignidade",
+     "t": "<b>Baixo índice mitótico</b> e <b>ausência de atipias significativas</b>"
+    },
+    {
+     "n": "Contraparte maligna",
+     "t": "<b>Leiomiossarcoma</b>: pleomorfismo acentuado, necrose e mitoses atípicas"
+    }
+   ],
+   "ids": [
+    "T32-1",
+    "T27-14"
+   ],
+   "nota": "Mesmo arranjo nos dois: o que decide o sufixo (-oma ou -sarcoma) são as atipias."
+  },
+  {
+   "img": "img/t31-q21.jpg",
+   "titulo": "Carcinoma de mama — padrão tubular",
+   "topic": "MIC",
+   "itens": [
+    {
+     "n": "Tipo",
+     "t": "<b>Epitelial GLANDULAR</b> — a mama é uma glândula"
+    },
+    {
+     "n": "Padrão",
+     "t": "<b>Tubular</b>: a proliferação forma túbulos"
+    },
+    {
+     "n": "Não confundir",
+     "t": "<b>Padrão basaloide</b> é de carcinoma basocelular, lesão de pele"
+    },
+    {
+     "n": "Fator de risco no caso",
+     "t": "<b>Terapia de reposição hormonal</b> — estímulo estrogênico prolongado"
+    }
+   ],
+   "ids": [
+    "T31-21"
+   ],
+   "nota": "Limites bem definidos à palpação não excluem malignidade — quem decide é a histologia."
+  },
+  {
+   "img": "img/t32-q07.jpg",
+   "titulo": "Adenocarcinoma intestinal — PAS e mucina",
+   "topic": "MIC",
+   "itens": [
+    {
+     "n": "Coloração A (PAS)",
+     "t": "Cora mucopolissacarídeos → evidencia a <b>mucina intracitoplasmática</b>"
+    },
+    {
+     "n": "Critério de malignidade",
+     "t": "<b>Glândulas irregulares INFILTRANDO o estroma</b>"
+    },
+    {
+     "n": "Atipias",
+     "t": "Estratificação nuclear, hipercromasia, ↑ relação núcleo:citoplasma, perda de polaridade"
+    },
+    {
+     "n": "Se não houvesse invasão",
+     "t": "Seria <b>adenoma</b> ou hiperplasia, não adenocarcinoma"
+    }
+   ],
+   "ids": [
+    "T32-7"
+   ],
+   "nota": "Mucina confirma diferenciação glandular; invasão confirma malignidade. São duas perguntas diferentes."
+  },
+  {
+   "img": "img/t32-q03.jpg",
+   "titulo": "Nódulo pulmonar metastático — alto grau",
+   "topic": "MET",
+   "itens": [
+    {
+     "n": "Contexto",
+     "t": "<b>Lesão cutânea prévia</b> + nódulo pulmonar = suspeita de metástase"
+    },
+    {
+     "n": "Seta A / B",
+     "t": "<b>Figuras de mitose</b> e <b>necrose</b>"
+    },
+    {
+     "n": "Interpretação",
+     "t": "Neoplasia maligna de <b>alto grau</b>, com proliferação acelerada e dano tecidual secundário"
+    },
+    {
+     "n": "Por que há necrose",
+     "t": "O tumor cresce mais rápido do que sua vascularização consegue acompanhar"
+    }
+   ],
+   "ids": [
+    "T32-3"
+   ],
+   "nota": "Compare com a lâmina de broncopneumonia: lá a histologia DESMENTE a suspeita clínica; aqui ela confirma."
   }
  ],
  "baralho": [
@@ -3742,6 +4881,42 @@ window.CADERNO = {
    "r": "Em fases específicas do ciclo celular, <b>EXCETO G0</b>. Células em <b>G0</b> estão em repouso e são <b>menos sensíveis</b> — um dos motivos de recidiva.",
    "tipo": "extra",
    "id": "FC063"
+  },
+  {
+   "img": "img/t32-q01.jpg",
+   "topic": "MIC",
+   "fig": "Leiomioma — benigno de músculo liso",
+   "p": "O que você vê nesta lâmina? Dê o tipo histológico e o achado que o define.",
+   "r": "<ul class=\"ident\"><li><b>Arranjo</b> — <b>Feixes entrecruzados</b> de células fusiformes, núcleos alongados</li><li><b>Cromatina</b> — <b>Fina</b>, sem hipercromasia</li><li><b>Critério de benignidade</b> — <b>Baixo índice mitótico</b> e <b>ausência de atipias significativas</b></li><li><b>Contraparte maligna</b> — <b>Leiomiossarcoma</b>: pleomorfismo acentuado, necrose e mitoses atípicas</li></ul>",
+   "tipo": "ident",
+   "id": "FC064"
+  },
+  {
+   "img": "img/t31-q21.jpg",
+   "topic": "MIC",
+   "fig": "Carcinoma de mama — padrão tubular",
+   "p": "O que você vê nesta lâmina? Dê o tipo histológico e o achado que o define.",
+   "r": "<ul class=\"ident\"><li><b>Tipo</b> — <b>Epitelial GLANDULAR</b> — a mama é uma glândula</li><li><b>Padrão</b> — <b>Tubular</b>: a proliferação forma túbulos</li><li><b>Não confundir</b> — <b>Padrão basaloide</b> é de carcinoma basocelular, lesão de pele</li><li><b>Fator de risco no caso</b> — <b>Terapia de reposição hormonal</b> — estímulo estrogênico prolongado</li></ul>",
+   "tipo": "ident",
+   "id": "FC065"
+  },
+  {
+   "img": "img/t32-q07.jpg",
+   "topic": "MIC",
+   "fig": "Adenocarcinoma intestinal — PAS e mucina",
+   "p": "O que você vê nesta lâmina? Dê o tipo histológico e o achado que o define.",
+   "r": "<ul class=\"ident\"><li><b>Coloração A (PAS)</b> — Cora mucopolissacarídeos → evidencia a <b>mucina intracitoplasmática</b></li><li><b>Critério de malignidade</b> — <b>Glândulas irregulares INFILTRANDO o estroma</b></li><li><b>Atipias</b> — Estratificação nuclear, hipercromasia, ↑ relação núcleo:citoplasma, perda de polaridade</li><li><b>Se não houvesse invasão</b> — Seria <b>adenoma</b> ou hiperplasia, não adenocarcinoma</li></ul>",
+   "tipo": "ident",
+   "id": "FC066"
+  },
+  {
+   "img": "img/t32-q03.jpg",
+   "topic": "MET",
+   "fig": "Nódulo pulmonar metastático — alto grau",
+   "p": "O que você vê nesta lâmina? Dê o tipo histológico e o achado que o define.",
+   "r": "<ul class=\"ident\"><li><b>Contexto</b> — <b>Lesão cutânea prévia</b> + nódulo pulmonar = suspeita de metástase</li><li><b>Seta A / B</b> — <b>Figuras de mitose</b> e <b>necrose</b></li><li><b>Interpretação</b> — Neoplasia maligna de <b>alto grau</b>, com proliferação acelerada e dano tecidual secundário</li><li><b>Por que há necrose</b> — O tumor cresce mais rápido do que sua vascularização consegue acompanhar</li></ul>",
+   "tipo": "ident",
+   "id": "FC067"
   }
  ]
 };

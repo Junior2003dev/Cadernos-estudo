@@ -82,9 +82,9 @@ window.CADERNOS = [
   "periodo": "4º período",
   "dataProva": "2026-12-08",
   "arquivado": false,
-  "nQuestoes": 100,
-  "nObjetivas": 100,
-  "nProvas": 4,
+  "nQuestoes": 152,
+  "nObjetivas": 152,
+  "nProvas": 6,
   "nIneditas": 0,
   "topicos": [
    "Conceitos e nomenclatura",
